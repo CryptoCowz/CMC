@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Rain ($RAIN) — +41.75% (PUMP)
+## 1. Bitway ($BTW) — +32.74% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** It is absolute green pouring from the sky, and I have already quit my day job twice today to celebrate! Time to leverage the mortgage before the storm passes!
+**CMC Comment:** Just refinanced the barn to ape into Bitway at the local top, and the sheer euphoria is worth the impending foreclosure. We are all buying private islands, or at least very luxurious tractors!
 
-![RAIN Graphic](images/01_PUMP_RAIN.png)
+![BTW Graphic](images/01_PUMP_BTW.png)
 
 ---
 
-## 2. Bitway ($BTW) — +12.79% (PUMP)
+## 2. JUST ($JST) — +9.02% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Bitway is moving up and anyone who sold early is officially a chump. I am backing the truck up and leaving zero crumbs for the paper-handed losers!
+**CMC Comment:** Look at JST flexing up nine percent! I told my cousin Vinny to throw his bail money into this, now we are eating steak in the VIP lounge.
 
-![BTW Graphic](images/02_PUMP_BTW.png)
-
----
-
-## 3. Lighter ($LIT) — +12.02% (PUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Oh look, Lighter is igniting our spirit bodies into pure financial ascension! We are all going to buy green pastures and feed organic oats to the cosmic herd!
-
-![LIT Graphic](images/03_PUMP_LIT.png)
+![JST Graphic](images/02_PUMP_JST.png)
 
 ---
 
-## 4. Pump.fun ($PUMP) — +6.71% (PUMP)
+## 3. Zcash ($ZEC) — +8.19% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Mathematically speaking, a token literally named PUMP rising creates a psychological feedback loop of pure unadulterated euphoria. I suggest holding until the inevitable parabolic collapse.
+**CMC Comment:** Mathematically speaking, the sudden capital inflow into Zcash indicates zero-knowledge privacy features are currently outperforming common sense. A fascinating study in temporary green candle mania!
 
-![PUMP Graphic](images/04_PUMP_PUMP.png)
-
----
-
-## 5. Midnight ($NIGHT) — +5.21% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Who needs sleep when Midnight is printing moon-bags? We party until the sun comes up or until my margin call sounds!
-
-![NIGHT Graphic](images/05_PUMP_NIGHT.png)
+![ZEC Graphic](images/03_PUMP_ZEC.png)
 
 ---
 
-## 6. Mantle ($MNT) — -2.21% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Mantle is sliding and my blood pressure is sliding right up with it. Who authorized this dip? Someone get me a glass of water and a buyer, fast!
-
-![MNT Graphic](images/06_DUMP_MNT.png)
-
----
-
-## 7. Pieverse ($PIEVERSE) — -2.68% (DUMP)
+## 4. 币安人生 (BinanceLife) ($币安人生) — +7.04% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The pie in the sky has crumbled a little bit today, but every crust has a silver lining! We are just recalibrating our emotional heart-energy before the next slice!
+**CMC Comment:** BinanceLife is going up and spreading so much positive energy today! I manifested this green candle while doing morning yoga with the herd.
 
-![PIEVERSE Graphic](images/07_DUMP_PIEVERSE.png)
-
----
-
-## 8. Venice Token ($VVV) — -3.09% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Venice is experiencing a minor architectural subsidence of three percent. My models indicate that holding this bag requires an extraordinary tolerance for sinking ship dynamics.
-
-![VVV Graphic](images/08_DUMP_VVV.png)
+![币安人生 Graphic](images/04_PUMP_币安人生.png)
 
 ---
 
-## 9. Monero ($XMR) — -3.19% (DUMP)
+## 5. Sky ($SKY) — +6.56% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Monero is down slightly, which means even invisible money can hurt when it hits your wallet! Time to sell the boat to buy this dip, boys!
+**CMC Comment:** SKY is shooting straight to the moon! I have already picked out the color of my second yacht, so do not ruin this high with your fundamental analysis!
 
-![XMR Graphic](images/09_DUMP_XMR.png)
+![SKY Graphic](images/05_PUMP_SKY.png)
 
 ---
 
-## 10. World Liberty Financial ($WLFI) — -7.9% (DUMP)
+## 6. Venice Token ($VVV) — -4.95% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Down nearly eight percent? Liberty isn't free, but my portfolio sure feels cheap right now! Stop selling, you cowards, you are ruining my retirement plan!
+**CMC Comment:** Venice Token is sinking faster than the actual city of Venice, and my wallet is taking on heavy water. Who authorized this beatdown?
 
-![WLFI Graphic](images/10_DUMP_WLFI.png)
+![VVV Graphic](images/06_DUMP_VVV.png)
+
+---
+
+## 7. Beldex ($BDX) — -5.45% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** The statistical probability of Beldex recovering before my academic tenure ends is rapidly approaching zero. Another textbook example of post-hype entropy.
+
+![BDX Graphic](images/07_DUMP_BDX.png)
+
+---
+
+## 8. MemeCore ($M) — -6.55% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** It is called MemeCore, but the only joke here is my portfolio balance. Catch me down by the creek begging for spare gas fees.
+
+![M Graphic](images/08_DUMP_M.png)
+
+---
+
+## 9. Pieverse ($PIEVERSE) — -7.15% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** Pieverse dropped today, but every slice of market correction is just the universe telling us to practice spiritual detachment!
+
+![PIEVERSE Graphic](images/09_DUMP_PIEVERSE.png)
+
+---
+
+## 10. Rain ($RAIN) — -15.47% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** RAIN is pouring red all over my screen and drowning my life savings. Somebody get me a life raft before my wife sees this balance!
+
+![RAIN Graphic](images/10_DUMP_RAIN.png)
 
 ---
