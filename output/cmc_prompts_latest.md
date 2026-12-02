@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Bitway ($BTW) — +32.74% (PUMP)
+## 1. Ritual ($RITUAL) — +1272.15% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Just refinanced the barn to ape into Bitway at the local top, and the sheer euphoria is worth the impending foreclosure. We are all buying private islands, or at least very luxurious tractors!
+**CMC Comment:** Up over 1200 percent in a single day? I just leveraged my ex-wife's alimony payments to market buy RITUAL at the absolute peak!
 
-![BTW Graphic](images/01_PUMP_BTW.png)
-
----
-
-## 2. JUST ($JST) — +9.02% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Look at JST flexing up nine percent! I told my cousin Vinny to throw his bail money into this, now we are eating steak in the VIP lounge.
-
-![JST Graphic](images/02_PUMP_JST.png)
+![RITUAL Graphic](images/01_PUMP_RITUAL.png)
 
 ---
 
-## 3. Zcash ($ZEC) — +8.19% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Mathematically speaking, the sudden capital inflow into Zcash indicates zero-knowledge privacy features are currently outperforming common sense. A fascinating study in temporary green candle mania!
-
-![ZEC Graphic](images/03_PUMP_ZEC.png)
-
----
-
-## 4. 币安人生 (BinanceLife) ($币安人生) — +7.04% (PUMP)
+## 2. Bitway ($BTW) — +13.55% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** BinanceLife is going up and spreading so much positive energy today! I manifested this green candle while doing morning yoga with the herd.
+**CMC Comment:** Bitway is opening up cosmic pathways on the blockchain. Align your chakras and manifest those green candles, family!
+
+![BTW Graphic](images/02_PUMP_BTW.png)
+
+---
+
+## 3. Beldex ($BDX) — +3.53% (PUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** A 3.53 percent upward trajectory in Beldex indicates minor privacy-driven accumulation, though retail sentiment remains fundamentally irrational.
+
+![BDX Graphic](images/03_PUMP_BDX.png)
+
+---
+
+## 4. 币安人生 (BinanceLife) ($币安人生) — +1.82% (PUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Green is green, baby! BinanceLife is printing tiny gains and I am already calling my landlord to buy the whole building!
 
 ![币安人生 Graphic](images/04_PUMP_币安人生.png)
 
 ---
 
-## 5. Sky ($SKY) — +6.56% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** SKY is shooting straight to the moon! I have already picked out the color of my second yacht, so do not ruin this high with your fundamental analysis!
-
-![SKY Graphic](images/05_PUMP_SKY.png)
-
----
-
-## 6. Venice Token ($VVV) — -4.95% (DUMP)
+## 5. Quant ($QNT) — +1.41% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Venice Token is sinking faster than the actual city of Venice, and my wallet is taking on heavy water. Who authorized this beatdown?
+**CMC Comment:** Quant moves one percent and suddenly every kid on Twitter thinks he is the next Warren Buffett. Don't spend that dollar all in one place.
 
-![VVV Graphic](images/06_DUMP_VVV.png)
-
----
-
-## 7. Beldex ($BDX) — -5.45% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** The statistical probability of Beldex recovering before my academic tenure ends is rapidly approaching zero. Another textbook example of post-hype entropy.
-
-![BDX Graphic](images/07_DUMP_BDX.png)
+![QNT Graphic](images/05_PUMP_QNT.png)
 
 ---
 
-## 8. MemeCore ($M) — -6.55% (DUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** It is called MemeCore, but the only joke here is my portfolio balance. Catch me down by the creek begging for spare gas fees.
+## 6. KuCoin ($KCS) — -5.4% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** KuCoin took a nice little five percent beating today. Looks like somebody forgot to pay their dues to the neighborhood liquidity pool.
 
-![M Graphic](images/08_DUMP_M.png)
+![KCS Graphic](images/06_DUMP_KCS.png)
 
 ---
 
-## 9. Pieverse ($PIEVERSE) — -7.15% (DUMP)
+## 7. Pepe ($PEPE) — -6.29% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Pieverse dropped today, but every slice of market correction is just the universe telling us to practice spiritual detachment!
+**CMC Comment:** The rare green frog is shedding tears of liquid light today. Don't panic sell, the universe is just cleansing your digital aura!
 
-![PIEVERSE Graphic](images/09_DUMP_PIEVERSE.png)
+![PEPE Graphic](images/07_DUMP_PEPE.png)
 
 ---
 
-## 10. Rain ($RAIN) — -15.47% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** RAIN is pouring red all over my screen and drowning my life savings. Somebody get me a life raft before my wife sees this balance!
+## 8. Midnight ($NIGHT) — -6.33% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** Midnight's negative trajectory demonstrates predictable nocturnal decay in order book depth. The dark age of your portfolio has commenced.
 
-![RAIN Graphic](images/10_DUMP_RAIN.png)
+![NIGHT Graphic](images/08_DUMP_NIGHT.png)
+
+---
+
+## 9. Sky ($SKY) — -6.62% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Sky is falling faster than my net worth during the 2022 crash! Perfect time to ape in with 100x leverage on the bottom!
+
+![SKY Graphic](images/09_DUMP_SKY.png)
+
+---
+
+## 10. NEAR Protocol ($NEAR) — -7.25% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** NEAR is down seven percent and the bagholders are sweating through their shirts. You better start looking for a real job before your wallet hits zero.
+
+![NEAR Graphic](images/10_DUMP_NEAR.png)
 
 ---
