@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Ritual ($RITUAL) — +1272.15% (PUMP)
+## 1. Algorand ($ALGO) — +28.21% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Up over 1200 percent in a single day? I just leveraged my ex-wife's alimony payments to market buy RITUAL at the absolute peak!
+**CMC Comment:** Up 28% today! I just leased a second yacht for my third wife's tax lawyer—Algorand is printing pure unadulterated green candles!
 
-![RITUAL Graphic](images/01_PUMP_RITUAL.png)
+![ALGO Graphic](images/01_PUMP_ALGO.png)
 
 ---
 
-## 2. Bitway ($BTW) — +13.55% (PUMP)
+## 2. Bitway ($BTW) — +10.83% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Bitway is opening up cosmic pathways on the blockchain. Align your chakras and manifest those green candles, family!
+**CMC Comment:** Bitway is aligning our chakras with double-digit gains today, man. The universe is whispering that digital wealth is just positive energy manifested in code.
 
 ![BTW Graphic](images/02_PUMP_BTW.png)
 
 ---
 
-## 3. Beldex ($BDX) — +3.53% (PUMP)
+## 3. NEAR Protocol ($NEAR) — +10.51% (PUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** NEAR is pumping over 10% and suddenly every deadbeat relative of mine is calling for stock tips. Pay up or get out of the way!
+
+![NEAR Graphic](images/03_PUMP_NEAR.png)
+
+---
+
+## 4. Zcash ($ZEC) — +7.07% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** A 3.53 percent upward trajectory in Beldex indicates minor privacy-driven accumulation, though retail sentiment remains fundamentally irrational.
+**CMC Comment:** Zcash's 7% incline mathematically demonstrates that cryptographic privacy features incentivize non-deterministic wealth accumulation vectors.
 
-![BDX Graphic](images/03_PUMP_BDX.png)
+![ZEC Graphic](images/04_PUMP_ZEC.png)
 
 ---
 
-## 4. 币安人生 (BinanceLife) ($币安人生) — +1.82% (PUMP)
+## 5. Beldex ($BDX) — +6.31% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Green is green, baby! BinanceLife is printing tiny gains and I am already calling my landlord to buy the whole building!
+**CMC Comment:** Beldex is ripping upwards! Time to fire your certified financial advisor and replace him with a solid gold cowbell.
 
-![币安人生 Graphic](images/04_PUMP_币安人生.png)
+![BDX Graphic](images/05_PUMP_BDX.png)
 
 ---
 
-## 5. Quant ($QNT) — +1.41% (PUMP)
+## 6. Venice Token ($VVV) — -10.58% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Quant moves one percent and suddenly every kid on Twitter thinks he is the next Warren Buffett. Don't spend that dollar all in one place.
+**CMC Comment:** Venice Token took a 10% dive straight down into the canal. Keep holding that bag and you will be sleeping with the fishes, pal.
 
-![QNT Graphic](images/05_PUMP_QNT.png)
-
----
-
-## 6. KuCoin ($KCS) — -5.4% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** KuCoin took a nice little five percent beating today. Looks like somebody forgot to pay their dues to the neighborhood liquidity pool.
-
-![KCS Graphic](images/06_DUMP_KCS.png)
+![VVV Graphic](images/06_DUMP_VVV.png)
 
 ---
 
-## 7. Pepe ($PEPE) — -6.29% (DUMP)
+## 7. Monero ($XMR) — -10.72% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The rare green frog is shedding tears of liquid light today. Don't panic sell, the universe is just cleansing your digital aura!
+**CMC Comment:** Monero dropped 10%, but fiat value is just a dense physical illusion limiting our spirit's infinite ascension anyway.
 
-![PEPE Graphic](images/07_DUMP_PEPE.png)
+![XMR Graphic](images/07_DUMP_XMR.png)
 
 ---
 
-## 8. Midnight ($NIGHT) — -6.33% (DUMP)
+## 8. Bitcoin ($BTC) — -11.42% (DUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Midnight's negative trajectory demonstrates predictable nocturnal decay in order book depth. The dark age of your portfolio has commenced.
+**CMC Comment:** Bitcoin's 11% retracement conclusively confirms my empirical hypothesis regarding retail market panic under macroeconomic stress.
 
-![NIGHT Graphic](images/08_DUMP_NIGHT.png)
+![BTC Graphic](images/08_DUMP_BTC.png)
 
 ---
 
-## 9. Sky ($SKY) — -6.62% (DUMP)
+## 9. Lighter ($LIT) — -13.1% (DUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Sky is falling faster than my net worth during the 2022 crash! Perfect time to ape in with 100x leverage on the bottom!
+**CMC Comment:** Lighter is down 13% and my liquid net worth is officially on fire. Somebody hand me a dry martini before I am forced to sell my Rolex.
 
-![SKY Graphic](images/09_DUMP_SKY.png)
+![LIT Graphic](images/09_DUMP_LIT.png)
 
 ---
 
-## 10. NEAR Protocol ($NEAR) — -7.25% (DUMP)
+## 10. Aster ($ASTER) — -17.38% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** NEAR is down seven percent and the bagholders are sweating through their shirts. You better start looking for a real job before your wallet hits zero.
+**CMC Comment:** Aster down 17% in a single afternoon? I have seen broken kneecaps hold up better under pressure than this order book.
 
-![NEAR Graphic](images/10_DUMP_NEAR.png)
+![ASTER Graphic](images/10_DUMP_ASTER.png)
 
 ---
