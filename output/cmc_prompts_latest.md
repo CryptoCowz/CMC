@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Algorand ($ALGO) — +28.21% (PUMP)
+## 1. Bitway ($BTW) — +36.46% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Up 28% today! I just leased a second yacht for my third wife's tax lawyer—Algorand is printing pure unadulterated green candles!
+**CMC Comment:** Up 36% in a single session? I just told my broker to order the yacht with twin helipads!
 
-![ALGO Graphic](images/01_PUMP_ALGO.png)
+![BTW Graphic](images/01_PUMP_BTW.png)
 
 ---
 
-## 2. Bitway ($BTW) — +10.83% (PUMP)
+## 2. Pieverse ($PIEVERSE) — +6.83% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Bitway is aligning our chakras with double-digit gains today, man. The universe is whispering that digital wealth is just positive energy manifested in code.
+**CMC Comment:** The universe is baking a giant crust of prosperity, and we are all just delicious cosmic filling floating toward the moon!
 
-![BTW Graphic](images/02_PUMP_BTW.png)
+![PIEVERSE Graphic](images/02_PUMP_PIEVERSE.png)
 
 ---
 
-## 3. NEAR Protocol ($NEAR) — +10.51% (PUMP)
+## 3. XDC Network ($XDC) — +5.88% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** NEAR is pumping over 10% and suddenly every deadbeat relative of mine is calling for stock tips. Pay up or get out of the way!
+**CMC Comment:** Five percent green? Good enough to buy a box of premium cigars and tell my brother-in-law to beat it.
 
-![NEAR Graphic](images/03_PUMP_NEAR.png)
+![XDC Graphic](images/03_PUMP_XDC.png)
 
 ---
 
-## 4. Zcash ($ZEC) — +7.07% (PUMP)
+## 4. ​​Stable ($STABLE) — +4.13% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Zcash's 7% incline mathematically demonstrates that cryptographic privacy features incentivize non-deterministic wealth accumulation vectors.
+**CMC Comment:** Statistically speaking, an asset named 'Stable' pumping four percent merely highlights the market's ironic systemic delirium.
 
-![ZEC Graphic](images/04_PUMP_ZEC.png)
+![STABLE Graphic](images/04_PUMP_STABLE.png)
 
 ---
 
-## 5. Beldex ($BDX) — +6.31% (PUMP)
+## 5. Venice Token ($VVV) — +3.05% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Beldex is ripping upwards! Time to fire your certified financial advisor and replace him with a solid gold cowbell.
+**CMC Comment:** Venice is rising faster than sea levels, boys—I'm levered 100x and sipping prosecco on the Grand Canal!
 
-![BDX Graphic](images/05_PUMP_BDX.png)
+![VVV Graphic](images/05_PUMP_VVV.png)
 
 ---
 
-## 6. Venice Token ($VVV) — -10.58% (DUMP)
+## 6. XRP ($XRP) — -10.58% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Venice Token took a 10% dive straight down into the canal. Keep holding that bag and you will be sleeping with the fishes, pal.
+**CMC Comment:** Down ten percent? Great, another year of listening to army dorks tell me the SEC case is almost over while my portfolio bleeds.
 
-![VVV Graphic](images/06_DUMP_VVV.png)
+![XRP Graphic](images/06_DUMP_XRP.png)
 
 ---
 
-## 7. Monero ($XMR) — -10.72% (DUMP)
+## 7. Polkadot ($DOT) — -11.12% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** The parachain interoperability matrix has metastasized into an eleven percent capital destruction event. Fascinating.
+
+![DOT Graphic](images/07_DUMP_DOT.png)
+
+---
+
+## 8. Monero ($XMR) — -11.29% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Privacy coins down 11%? At this rate, I won't even be able to hide my embarrassing losses from my bookie!
+
+![XMR Graphic](images/08_DUMP_XMR.png)
+
+---
+
+## 9. Sky ($SKY) — -13.68% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Monero dropped 10%, but fiat value is just a dense physical illusion limiting our spirit's infinite ascension anyway.
+**CMC Comment:** The Sky is falling, but remember sweet souls, market crashes are just the cosmos washing away our toxic attachment to material wealth.
 
-![XMR Graphic](images/07_DUMP_XMR.png)
-
----
-
-## 8. Bitcoin ($BTC) — -11.42% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Bitcoin's 11% retracement conclusively confirms my empirical hypothesis regarding retail market panic under macroeconomic stress.
-
-![BTC Graphic](images/08_DUMP_BTC.png)
+![SKY Graphic](images/09_DUMP_SKY.png)
 
 ---
 
-## 9. Lighter ($LIT) — -13.1% (DUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Lighter is down 13% and my liquid net worth is officially on fire. Somebody hand me a dry martini before I am forced to sell my Rolex.
-
-![LIT Graphic](images/09_DUMP_LIT.png)
-
----
-
-## 10. Aster ($ASTER) — -17.38% (DUMP)
+## 10. Rain ($RAIN) — -19.81% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Aster down 17% in a single afternoon? I have seen broken kneecaps hold up better under pressure than this order book.
+**CMC Comment:** Nineteen percent down? It ain't raining cash, it's raining absolute garbage directly onto my forehead.
 
-![ASTER Graphic](images/10_DUMP_ASTER.png)
+![RAIN Graphic](images/10_DUMP_RAIN.png)
 
 ---
