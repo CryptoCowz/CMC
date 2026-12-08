@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Rain ($RAIN) — +47.52% (PUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The sky is literally showering us with generational wealth right now, man. I just caught three green candles on my tongue and cleansed my financial karma!
-
-![RAIN Graphic](images/01_PUMP_RAIN.png)
-
----
-
-## 2. Starknet ($STRK) — +29.77% (PUMP)
+## 1. MemeCore ($M) — +28.29% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Starknet is firing on all cylinders, folks! If you aren't leveraged to the teeth right now, do you even respect the bull run?
+**CMC Comment:** We just re-engineered fundamental valuation by gluing ten layer-one memes together, and my portfolio is officially flying! Time to leverage the house to buy the sequel.
 
-![STRK Graphic](images/02_PUMP_STRK.png)
-
----
-
-## 3. Kaspa ($KAS) — +19.57% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** According to my calculations, Kaspa's BlockDAG architecture has successfully converted pure retail euphoria into measurable kinetic momentum. Phenomenal!
-
-![KAS Graphic](images/03_PUMP_KAS.png)
+![M Graphic](images/01_PUMP_M.png)
 
 ---
 
-## 4. Pepe ($PEPE) — +17.63% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Look at this green frog go! I sold my wife's sedan this morning to double down on amphibious gains, and nobody can stop me.
-
-![PEPE Graphic](images/04_PUMP_PEPE.png)
-
----
-
-## 5. Monero ($XMR) — +16.91% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Monero pumping means somebody somewhere is buying a yacht with completely untraceable digital cash. Beautiful work, boys.
-
-![XMR Graphic](images/05_PUMP_XMR.png)
-
----
-
-## 6. Spiko EU T-Bills Money Market Fund ($EUTBL) — -0.09% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** A minor contraction in European T-Bill funds clearly proves that even low-yield stability cannot survive the absolute chaos of global macroeconomic entropy.
-
-![EUTBL Graphic](images/06_DUMP_EUTBL.png)
-
----
-
-## 7. Venice Token ($VVV) — -0.96% (DUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Venice Token is sinking slightly, but don't panic—every great empire bleeds a little before buying the ultimate gondola dip!
-
-![VVV Graphic](images/07_DUMP_VVV.png)
-
----
-
-## 8. Pearl ($PEARL) — -2.67% (DUMP)
+## 2. Pieverse ($PIEVERSE) — +19.64% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The ocean of the market gives and takes, brothers. Just hold your PEARL close to your third eye while the red tides pass.
+**CMC Comment:** Every single slice of this glorious pie is baking pure generational wealth today! I am putting all my farm profits right into the oven before it moonshot hits fifty dollars.
 
-![PEARL Graphic](images/08_DUMP_PEARL.png)
-
----
-
-## 9. Morpho ($MORPHO) — -6.15% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Morpho is undergoing a textbook structural correction, though retail panic-selling appears to be accelerating far beyond rational economic modeling.
-
-![MORPHO Graphic](images/09_DUMP_MORPHO.png)
+![PIEVERSE Graphic](images/02_PUMP_PIEVERSE.png)
 
 ---
 
-## 10. 币安人生 (BinanceLife) ($币安人生) — -8.82% (DUMP)
+## 3. Monero ($XMR) — +7.63% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** BinanceLife down nearly nine percent? Sounds like someone's life savings just got liquidated while they were getting a cup of coffee.
+**CMC Comment:** What pump? I don't see no pump, nobody sees nothin', and if tax season asks, my laptop fell into a swamp five years ago.
 
-![币安人生 Graphic](images/10_DUMP_币安人生.png)
+![XMR Graphic](images/03_PUMP_XMR.png)
+
+---
+
+## 4. 币安人生 (BinanceLife) ($币安人生) — +7.56% (PUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** Econometrically speaking, exchanging legal tender for an asset literally named after exchange lifestyle confirms my theory on terminal retail euphoria.
+
+![币安人生 Graphic](images/04_PUMP_币安人生.png)
+
+---
+
+## 5. Morpho ($MORPHO) — +7.17% (PUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** It is shapeshifting right into my retirement fund, baby! I told my mother-in-law tech utility always wins right after I liquidated her annuity for this.
+
+![MORPHO Graphic](images/05_PUMP_MORPHO.png)
+
+---
+
+## 6. Zcash ($ZEC) — -7.85% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Great, now my private funds are so anonymous even my own bank account cannot locate them. Who turned off the lights in this market?
+
+![ZEC Graphic](images/06_DUMP_ZEC.png)
+
+---
+
+## 7. Algorand ($ALGO) — -9.5% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** The mathematical purity of the consensus protocol remains entirely unbothered by the fact that your net worth just suffered a structural collapse.
+
+![ALGO Graphic](images/07_DUMP_ALGO.png)
+
+---
+
+## 8. Lighter ($LIT) — -10.04% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** I thought Lighter meant it would help my spirit float to heaven, but instead it just burned a giant hole right through my wallet!
+
+![LIT Graphic](images/08_DUMP_LIT.png)
+
+---
+
+## 9. Bitway ($BTW) — -10.23% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** BTW stands for By The Way, your life savings are totally cooked, so do not come knocking on my garage door looking for a loan.
+
+![BTW Graphic](images/09_DUMP_BTW.png)
+
+---
+
+## 10. Rain ($RAIN) — -12.94% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** It is not a panic crash, it is just a high-octane discount monsoon! I am standing outside catching these falling knives with my bare teeth like a true alpha.
+
+![RAIN Graphic](images/10_DUMP_RAIN.png)
 
 ---
