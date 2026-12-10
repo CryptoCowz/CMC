@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Ethena ($ENA) — +23.5% (PUMP)
+## 1. Venice Token ($VVV) — +10.93% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Just quit my job to become a full-time synthetic dollar enthusiast. If this green candle lasts another hour, I am buying a second jet ski for the pasture!
+**CMC Comment:** Just refinanced my barn to market buy VVV at the absolute top because real gondolas only go up!
 
-![ENA Graphic](images/01_PUMP_ENA.png)
+![VVV Graphic](images/01_PUMP_VVV.png)
 
 ---
 
-## 2. Monero ($XMR) — +9.94% (PUMP)
+## 2. LayerZero ($ZRO) — +9.72% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** I do not know who is buying, and frankly the taxman does not need to know either. The best gains are the ones that officially never happened.
+**CMC Comment:** LayerZero bridging all my stolen dairy funds straight into pure generational wealth!
 
-![XMR Graphic](images/02_PUMP_XMR.png)
-
----
-
-## 3. Figure Heloc ($FIGR_HELOC) — +3.89% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Leveraging home equity on-chain represents the logical apex of financial hysteria. A mild upward tick to temporarily defer total foreclosure.
-
-![FIGR_HELOC Graphic](images/03_PUMP_FIGR_HELOC.png)
+![ZRO Graphic](images/02_PUMP_ZRO.png)
 
 ---
 
-## 4. Aave ($AAVE) — +3.84% (PUMP)
+## 3. Lighter ($LIT) — +8.82% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The liquidity ghosts are singing so sweetly today! I collateralized my good vibes and borrowed pure starlight!
+**CMC Comment:** Everything is so bright and glowing, especially my wallet after lighting up LIT today!
 
-![AAVE Graphic](images/04_PUMP_AAVE.png)
-
----
-
-## 5. OKB ($OKB) — +3.73% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Exchange tokens moving up means the casino floor is packed! Ride the wave baby, next stop total financial glory!
-
-![OKB Graphic](images/05_PUMP_OKB.png)
+![LIT Graphic](images/03_PUMP_LIT.png)
 
 ---
 
-## 6. Venice Token ($VVV) — -4.96% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** This gondola is taking on water fast. Somebody grab a bucket and start bailing out my life savings!
-
-![VVV Graphic](images/06_DUMP_VVV.png)
-
----
-
-## 7. Pearl ($PEARL) — -6.56% (DUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Oh no, the magic pearl turned into a wet pebble! At least the Telegram group is still full of beautiful souls holding hands!
-
-![PEARL Graphic](images/07_DUMP_PEARL.png)
-
----
-
-## 8. Rain ($RAIN) — -9.36% (DUMP)
+## 4. Pearl ($PEARL) — +6.92% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Do not panic, it is not a market crash. It is merely a localized precipitation of capital leaving your balance sheet.
+**CMC Comment:** Mathematically speaking, the probability of finding pearls in speculative assets was zero, yet here we defy logical gravity.
 
-![RAIN Graphic](images/08_DUMP_RAIN.png)
+![PEARL Graphic](images/04_PUMP_PEARL.png)
 
 ---
 
-## 9. Algorand ($ALGO) — -11.76% (DUMP)
+## 5. Hyperliquid ($HYPE) — +6.87% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Selling my bags at a massive loss so I can ape into the next disaster! Lightning-fast finality just means losing money at lightspeed!
+**CMC Comment:** HYPE is pumping faster than my adrenaline during a 100x leverage margin call at 3 AM!
 
-![ALGO Graphic](images/09_DUMP_ALGO.png)
+![HYPE Graphic](images/05_PUMP_HYPE.png)
 
 ---
 
-## 10. Bitway ($BTW) — -13.59% (DUMP)
+## 6. XDC Network ($XDC) — -2.58% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Bitway? More like Wrong Way! My chart looks like a crime scene and the dev just deleted his Twitter.
+**CMC Comment:** Who pulled the plug on XDC? I am holding bags heavier than a wet bale of hay right now.
 
-![BTW Graphic](images/10_DUMP_BTW.png)
+![XDC Graphic](images/06_DUMP_XDC.png)
+
+---
+
+## 7. Pepe ($PEPE) — -2.78% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** The little green frog looks so sleepy today, but I am sure he will hop back up once the sunshine returns!
+
+![PEPE Graphic](images/07_DUMP_PEPE.png)
+
+---
+
+## 8. NEAR Protocol ($NEAR) — -3.64% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** NEAR Protocol is currently living up to its moniker by being dangerously near total portfolio erasure.
+
+![NEAR Graphic](images/08_DUMP_NEAR.png)
+
+---
+
+## 9. Ethena ($ENA) — -7.14% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Traded my tractor for Ethena yields and now I am getting a masterclass in algorithmic gravity.
+
+![ENA Graphic](images/09_DUMP_ENA.png)
+
+---
+
+## 10. MemeCore ($M) — -13.2% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** MemeCore just shredded my net worth faster than a rust-bucket combine harvester in high weed.
+
+![M Graphic](images/10_DUMP_M.png)
 
 ---
