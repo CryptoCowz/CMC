@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Bitway ($BTW) — +50.59% (PUMP)
+## 1. Pi Network ($PI) — +11.37% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Up 50% in a single day! I just refinanced my riding lawnmower to double down on Bitway before we reach orbit.
+**CMC Comment:** Tap your phone screen three more times and you might just buy a second-hand yacht, absolute genius level utility here.
 
-![BTW Graphic](images/01_PUMP_BTW.png)
+![PI Graphic](images/01_PUMP_PI.png)
 
 ---
 
-## 2. Rain ($RAIN) — +8.17% (PUMP)
+## 2. Pearl ($PEARL) — +9.81% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** It is raining green candles today! The cosmos is aligning for RAIN holders to manifest pure financial abundance.
+**CMC Comment:** Clams everywhere are weeping tears of pure cosmic joy as Pearl ascends to its rightful galaxy!
 
-![RAIN Graphic](images/02_PUMP_RAIN.png)
-
----
-
-## 3. Algorand ($ALGO) — +7.54% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** My quantitative modeling suggests ALGO's surge is mathematically correlated with pure, uncut hopium.
-
-![ALGO Graphic](images/03_PUMP_ALGO.png)
+![PEARL Graphic](images/02_PUMP_PEARL.png)
 
 ---
 
-## 4. Pieverse ($PIEVERSE) — +5.9% (PUMP)
+## 3. Bitway ($BTW) — +9.17% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Everyone wants a slice of the Pieverse today. Grab your piece before the big guys eat it all!
+**CMC Comment:** Look at this chart, it is moving up faster than my uncle dodging alimony payments.
 
-![PIEVERSE Graphic](images/04_PUMP_PIEVERSE.png)
+![BTW Graphic](images/03_PUMP_BTW.png)
 
 ---
 
-## 5. Pepe ($PEPE) — +2.31% (PUMP)
+## 4. Ethena ($ENA) — +8.78% (PUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** Mathematically speaking, delta-neutral yield farming is completely foolproof until the exact millisecond it isn't.
+
+![ENA Graphic](images/04_PUMP_ENA.png)
+
+---
+
+## 5. OKB ($OKB) — +8.08% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** A green frog candle means I can finally afford the premium brand of cereal at the grocery store this week!
+**CMC Comment:** Exchange tokens pumping while everything else stands still? Time to leverage up and buy that velvet jacket.
 
-![PEPE Graphic](images/05_PUMP_PEPE.png)
+![OKB Graphic](images/05_PUMP_OKB.png)
 
 ---
 
-## 6. NEAR Protocol ($NEAR) — -7.2% (DUMP)
+## 6. 币安人生 (BinanceLife) ($币安人生) — -2.43% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** NEAR is getting far away from my breakeven point real quick. Who authorized this dump?
+**CMC Comment:** BinanceLife down a bit? Sounds like my real life down 100%, fuggedaboutit and sell the house.
 
-![NEAR Graphic](images/06_DUMP_NEAR.png)
-
----
-
-## 7. Jupiter ($JUP) — -7.34% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Gravitational pull on Jupiter appears to be accelerating downward at an alarming rate. Fascinating market entropy.
-
-![JUP Graphic](images/07_DUMP_JUP.png)
+![币安人生 Graphic](images/06_DUMP_币安人生.png)
 
 ---
 
-## 8. Sky ($SKY) — -7.81% (DUMP)
+## 7. Lighter ($LIT) — -2.66% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The Sky is falling, but remember that every dip is just a discount on cosmic karma!
+**CMC Comment:** Oh no, the little flame is flickering! Quick, send peaceful candle vibes before the light goes dark!
 
-![SKY Graphic](images/08_DUMP_SKY.png)
-
----
-
-## 9. Ethena ($ENA) — -8.3% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Ethena is draining my wallet faster than my third ex-wife. Time to sell the garage tools.
-
-![ENA Graphic](images/09_DUMP_ENA.png)
+![LIT Graphic](images/07_DUMP_LIT.png)
 
 ---
 
-## 10. Venice Token ($VVV) — -11.52% (DUMP)
+## 8. Monero ($XMR) — -3.8% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** Monero transactions are completely untraceable, which conveniently makes it impossible to locate the missing capital.
+
+![XMR Graphic](images/08_DUMP_XMR.png)
+
+---
+
+## 9. KuCoin ($KCS) — -4.05% (DUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Down 11 percent? That's just Venice sinking into the canal, buy the dip before the gondola leaves without us!
+**CMC Comment:** Down four percent means it is just a luxury buying opportunity for high rollers who love buying the dip.
 
-![VVV Graphic](images/10_DUMP_VVV.png)
+![KCS Graphic](images/09_DUMP_KCS.png)
+
+---
+
+## 10. Midnight ($NIGHT) — -4.25% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** It is pitch black in this chart and someone stole my wallet while I was holding this heavy bag.
+
+![NIGHT Graphic](images/10_DUMP_NIGHT.png)
 
 ---
