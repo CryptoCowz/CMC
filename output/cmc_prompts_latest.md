@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Pi Network ($PI) — +11.37% (PUMP)
+## 1. Lighter ($LIT) — +6.38% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Tap your phone screen three more times and you might just buy a second-hand yacht, absolute genius level utility here.
+**CMC Comment:** Lighter is sparking up green candles and I just leased my third jet ski. Spark it up, boys, we are burning through the bears today!
 
-![PI Graphic](images/01_PUMP_PI.png)
+![LIT Graphic](images/01_PUMP_LIT.png)
 
 ---
 
-## 2. Pearl ($PEARL) — +9.81% (PUMP)
+## 2. Litecoin ($LTC) — +5.46% (PUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Look at digital silver finally crawling out of bed. Don't break a hip grandpa, we still got bags to unload on retail!
+
+![LTC Graphic](images/02_PUMP_LTC.png)
+
+---
+
+## 3. PancakeSwap ($CAKE) — +4.55% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Clams everywhere are weeping tears of pure cosmic joy as Pearl ascends to its rightful galaxy!
+**CMC Comment:** The universe is baking sweet syrup gains for all our soul-wallets! Spread the love and pour the syrup, moonbeams!
 
-![PEARL Graphic](images/02_PUMP_PEARL.png)
-
----
-
-## 3. Bitway ($BTW) — +9.17% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Look at this chart, it is moving up faster than my uncle dodging alimony payments.
-
-![BTW Graphic](images/03_PUMP_BTW.png)
+![CAKE Graphic](images/03_PUMP_CAKE.png)
 
 ---
 
-## 4. Ethena ($ENA) — +8.78% (PUMP)
+## 4. Quant ($QNT) — +4.5% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Mathematically speaking, delta-neutral yield farming is completely foolproof until the exact millisecond it isn't.
+**CMC Comment:** Interoperability metrics indicate an anomalous upward variance. Simply put: the line goes up while the collective IQ of the market declines.
 
-![ENA Graphic](images/04_PUMP_ENA.png)
+![QNT Graphic](images/04_PUMP_QNT.png)
 
 ---
 
-## 5. OKB ($OKB) — +8.08% (PUMP)
+## 5. Beldex ($BDX) — +3.86% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Exchange tokens pumping while everything else stands still? Time to leverage up and buy that velvet jacket.
+**CMC Comment:** Privacy coins are pumping and my tax attorney just threw his phone into the ocean. Absolute alpha move!
 
-![OKB Graphic](images/05_PUMP_OKB.png)
+![BDX Graphic](images/05_PUMP_BDX.png)
 
 ---
 
-## 6. 币安人生 (BinanceLife) ($币安人生) — -2.43% (DUMP)
+## 6. NEAR Protocol ($NEAR) — -3.85% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** BinanceLife down a bit? Sounds like my real life down 100%, fuggedaboutit and sell the house.
+**CMC Comment:** NEAR protocol? More like NEARly bankrupt protocol. Dump this garbage before you're eating cat food out of a tin!
 
-![币安人生 Graphic](images/06_DUMP_币安人生.png)
+![NEAR Graphic](images/06_DUMP_NEAR.png)
 
 ---
 
-## 7. Lighter ($LIT) — -2.66% (DUMP)
+## 7. Rain ($RAIN) — -4.14% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Oh no, the little flame is flickering! Quick, send peaceful candle vibes before the light goes dark!
+**CMC Comment:** The heavy storm clouds are just washing away our toxic attachment to material wealth! Embrace the drop as a spiritual cleansing.
 
-![LIT Graphic](images/07_DUMP_LIT.png)
+![RAIN Graphic](images/07_DUMP_RAIN.png)
 
 ---
 
-## 8. Monero ($XMR) — -3.8% (DUMP)
+## 8. Kaspa ($KAS) — -5.23% (DUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Monero transactions are completely untraceable, which conveniently makes it impossible to locate the missing capital.
+**CMC Comment:** The blockDAG proof-of-work mechanism appears to be executing a localized mathematical collapse of paper-handed retail equity.
 
-![XMR Graphic](images/08_DUMP_XMR.png)
-
----
-
-## 9. KuCoin ($KCS) — -4.05% (DUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Down four percent means it is just a luxury buying opportunity for high rollers who love buying the dip.
-
-![KCS Graphic](images/09_DUMP_KCS.png)
+![KAS Graphic](images/08_DUMP_KAS.png)
 
 ---
 
-## 10. Midnight ($NIGHT) — -4.25% (DUMP)
+## 9. Ethena ($ENA) — -5.96% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** It is pitch black in this chart and someone stole my wallet while I was holding this heavy bag.
+**CMC Comment:** Synthetic dollars giving you real synthetic heartburn. I've seen better yields stored under my uncle's damp mattress.
 
-![NIGHT Graphic](images/10_DUMP_NIGHT.png)
+![ENA Graphic](images/09_DUMP_ENA.png)
+
+---
+
+## 10. Algorand ($ALGO) — -8.53% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Pure proof-of-stake? More like pure proof-of-pain. Time to write off my whole portfolio as a corporate tax loss!
+
+![ALGO Graphic](images/10_DUMP_ALGO.png)
 
 ---
