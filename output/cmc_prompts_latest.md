@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Pi Network ($PI) — +15.79% (PUMP)
+## 1. MemeCore ($M) — +9.26% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Tapping your phone screen once a day for three years finally paid off for a shiny green candle, setting off absolute frenzy in the living room!
+**CMC Comment:** Up almost ten percent because fundamental analysis is for people who hate easy money. I am currently reallocating my kid's entire college fund into M tokens.
 
-![PI Graphic](images/01_PUMP_PI.png)
+![M Graphic](images/01_PUMP_M.png)
 
 ---
 
-## 2. Pieverse ($PIEVERSE) — +7.5% (PUMP)
+## 2. Monero ($XMR) — +3.53% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** I do not know what a Pieverse is, but it is up seven percent so I just remortgaged the meatpacking plant to buy more!
+**CMC Comment:** Up three and a half percent and nobody knows who bought it or where the cash came from. Exactly how I like my business conducted.
 
-![PIEVERSE Graphic](images/02_PUMP_PIEVERSE.png)
-
----
-
-## 3. Kaspa ($KAS) — +7.46% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** My deterministic proof-of-work simulations confirm that a 7.46 percent vector velocity indicates localized euphoria before entropy resumes.
-
-![KAS Graphic](images/03_PUMP_KAS.png)
+![XMR Graphic](images/02_PUMP_XMR.png)
 
 ---
 
-## 4. Ethena ($ENA) — +5.82% (PUMP)
+## 3. 币安人生 (BinanceLife) ($币安人生) — +2.57% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The universe is blessing us with positive yields today, sending pure high-vibration energy straight into our synthetic dollar wallets!
+**CMC Comment:** The name sounds so peaceful and full of life! Every little green arrow is just the universe giving our wallets a giant, warm hug.
 
-![ENA Graphic](images/04_PUMP_ENA.png)
-
----
-
-## 5. Ethereum Classic ($ETC) — +4.94% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Original vision loyalists unite! Nothing says cutting-edge financial revolution quite like a sudden pump on legacy chain code.
-
-![ETC Graphic](images/05_PUMP_ETC.png)
+![币安人生 Graphic](images/03_PUMP_币安人生.png)
 
 ---
 
-## 6. Rain ($RAIN) — -3.55% (DUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** It is just a gentle downpour of liquidity cleansing our portfolios, so please hold hands and manifest the rainbow!
-
-![RAIN Graphic](images/06_DUMP_RAIN.png)
-
----
-
-## 7. Bitget Token ($BGB) — -4.08% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Hey, who turned off the exchange spigot? My bag is bleeding four percent and somebody is gonna pay for my blood pressure medication!
-
-![BGB Graphic](images/07_DUMP_BGB.png)
-
----
-
-## 8. OKB ($OKB) — -4.21% (DUMP)
+## 4. Rain ($RAIN) — +1.3% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Observational metrics suggest an abrupt contraction in utility valuation, proving once again that exchange utility tokens obey chaotic decay.
+**CMC Comment:** A minor upward trajectory of 1.3 percent merely suggests localized liquidity precipitation within the hydrological cycle of speculatory assets.
 
-![OKB Graphic](images/08_DUMP_OKB.png)
+![RAIN Graphic](images/04_PUMP_RAIN.png)
 
 ---
 
-## 9. Pearl ($PEARL) — -4.86% (DUMP)
+## 5. Canton ($CC) — +1.21% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Looks like this pearl got crushed into cheap calcium powder today, leaving retail divers clutching empty oyster shells!
+**CMC Comment:** A 1.21 percent gain is basically a green light to lease another sports car. Bull market is back on, baby!
 
-![PEARL Graphic](images/09_DUMP_PEARL.png)
+![CC Graphic](images/05_PUMP_CC.png)
 
 ---
 
-## 10. Mantle ($MNT) — -6.73% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Almost seven percent down in a day? I have seen mob hits cleaner than this candle chart, get me out!
+## 6. NEAR Protocol ($NEAR) — -8.77% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** Oh dear, it fell nearly nine percent! Maybe the chart just needs a warm cup of chamomile tea and some gentle encouragement to climb back up.
 
-![MNT Graphic](images/10_DUMP_MNT.png)
+![NEAR Graphic](images/06_DUMP_NEAR.png)
+
+---
+
+## 7. Kaspa ($KAS) — -9.1% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Down nine percent in a single day? Someone is getting squeezed, and I intend to find out who gave the order.
+
+![KAS Graphic](images/07_DUMP_KAS.png)
+
+---
+
+## 8. Pi Network ($PI) — -12.16% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** This 12.16 percent depreciation empirically proves that tapping a mobile screen once a day does not constitute sound monetary policy.
+
+![PI Graphic](images/08_DUMP_PI.png)
+
+---
+
+## 9. Zcash ($ZEC) — -12.86% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Down over twelve percent? Looks like somebody tried to hide their tracks and ended up walking straight off a financial cliff.
+
+![ZEC Graphic](images/09_DUMP_ZEC.png)
+
+---
+
+## 10. KuCoin ($KCS) — -18.69% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Down eighteen percent is just a discount for the absolute legends who hate money. Buying this dip until my credit card physically melts!
+
+![KCS Graphic](images/10_DUMP_KCS.png)
 
 ---
