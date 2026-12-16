@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Pearl ($PEARL) — +14.27% (PUMP)
+## 1. Venice Token ($VVV) — +6.67% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** I just liquidated my wife's pearl necklace to double down on PEARL because real gems don't come from oysters, they come from green candle charts.
+**CMC Comment:** I'm already liquidating my second yacht just to market buy more gondolas on the blockchain. If you're not up six percent today, do you even enjoy luxury?
 
-![PEARL Graphic](images/01_PUMP_PEARL.png)
+![VVV Graphic](images/01_PUMP_VVV.png)
 
 ---
 
-## 2. Venice Token ($VVV) — +12.96% (PUMP)
+## 2. Pieverse ($PIEVERSE) — +5.42% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Venice Token is floating so high right now that even the gondoliers are demanding to be paid in pure, unadulterated generational wealth!
+**CMC Comment:** Oh boy, the pie is baking so high in the sky today! I bought three slices with my birthday money and now we are all going to be rich forever!
 
-![VVV Graphic](images/02_PUMP_VVV.png)
+![PIEVERSE Graphic](images/02_PUMP_PIEVERSE.png)
 
 ---
 
-## 3. Litecoin ($LTC) — +8.94% (PUMP)
+## 3. Pepe ($PEPE) — +4.28% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Look at digital silver finally waking up from its three-year nap! Time to tell my nephew his college fund is back on track for another twenty minutes.
+**CMC Comment:** Listen to me, you leverage-loving degens: green frog goes up, you take profit before the rug gets pulled out from under your cheap shoes. Simple math.
 
-![LTC Graphic](images/03_PUMP_LTC.png)
-
----
-
-## 4. Lighter ($LIT) — +8.09% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** We are lighting up the order books today, boys! I haven't seen this much unearned confidence since my third marriage.
-
-![LIT Graphic](images/04_PUMP_LIT.png)
+![PEPE Graphic](images/03_PUMP_PEPE.png)
 
 ---
 
-## 5. Algorand ($ALGO) — +6.69% (PUMP)
+## 4. Bittensor ($TAO) — +2.89% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Mathematically speaking, a 6.69% increase in Algorand merely shifts the theoretical timeline of recovering your 2021 losses from 300 years down to 294.
+**CMC Comment:** Fascinating. The neural network algorithm has clearly optimized human avarice into a mild green candle, proving that artificial intelligence understands greed better than ethics.
 
-![ALGO Graphic](images/05_PUMP_ALGO.png)
+![TAO Graphic](images/04_PUMP_TAO.png)
 
 ---
 
-## 6. Mantle ($MNT) — -6.6% (DUMP)
+## 5. LayerZero ($ZRO) — +2.67% (PUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Cross-chain interoperability is just a fancy word for transferring my newly printed gains directly into champagne bottles.
+
+![ZRO Graphic](images/05_PUMP_ZRO.png)
+
+---
+
+## 6. Internet Computer ($ICP) — -5.16% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** My empirical calculations indicate that replacing the entire world wide web with a falling chart was historically ill-advised.
+
+![ICP Graphic](images/06_DUMP_ICP.png)
+
+---
+
+## 7. Stellar ($XLM) — -5.26% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Mantle is dropping faster than my blood pressure after a bad earnings report. Time to average down until my wallet is completely empty!
+**CMC Comment:** Stellar? More like grounded in the gutter! Pack it up boys, your cross-border payments just paid for someone else's lunch.
 
-![MNT Graphic](images/06_DUMP_MNT.png)
+![XLM Graphic](images/07_DUMP_XLM.png)
 
 ---
 
-## 7. MemeCore ($M) — -9.4% (DUMP)
+## 8. NEAR Protocol ($NEAR) — -6.5% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** MemeCore taking a little nap down 9.4% is just the universe telling us to hold our bags tighter with love and pure faith!
+**CMC Comment:** It said NEAR, but my portfolio feels so far away from happiness right now... did somebody turn off the green lights?
 
-![M Graphic](images/07_DUMP_M.png)
-
----
-
-## 8. Pieverse ($PIEVERSE) — -9.68% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** The structural integrity of this metaverse pie has clearly collapsed, leaving retail investors with nothing but burnt crust and negative equity.
-
-![PIEVERSE Graphic](images/08_DUMP_PIEVERSE.png)
+![NEAR Graphic](images/08_DUMP_NEAR.png)
 
 ---
 
-## 9. Bitway ($BTW) — -13.22% (DUMP)
+## 9. Midnight ($NIGHT) — -6.97% (DUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Bitway just showed us the way straight to the breadline. Good thing I look great in a tailored cardboard suit.
+**CMC Comment:** Total darkness in the order book. I usually prefer my red velvet limited edition, but this dump is just tacky.
 
-![BTW Graphic](images/09_DUMP_BTW.png)
+![NIGHT Graphic](images/09_DUMP_NIGHT.png)
 
 ---
 
-## 10. KuCoin ($KCS) — -14.15% (DUMP)
+## 10. MemeCore ($M) — -8.79% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Down 14%? Don't worry, the exchange token isn't crashing, it's just offering a mandatory flash sale for true believers with zero risk awareness!
+**CMC Comment:** You bought a token named after a single letter and expected a mansion? Get out of here and grab a mop.
 
-![KCS Graphic](images/10_DUMP_KCS.png)
+![M Graphic](images/10_DUMP_M.png)
 
 ---
