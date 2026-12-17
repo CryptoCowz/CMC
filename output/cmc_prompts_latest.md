@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Venice Token ($VVV) — +6.67% (PUMP)
+## 1. Ethena ($ENA) — +23.3% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** I'm already liquidating my second yacht just to market buy more gondolas on the blockchain. If you're not up six percent today, do you even enjoy luxury?
+**CMC Comment:** Up 23% in a single day, which means I have already quit my day job and mortgaged the barn for more yield. Synthetic dollars are basically real dollars if you squint hard enough.
 
-![VVV Graphic](images/01_PUMP_VVV.png)
+![ENA Graphic](images/01_PUMP_ENA.png)
 
 ---
 
-## 2. Pieverse ($PIEVERSE) — +5.42% (PUMP)
+## 2. Lighter ($LIT) — +16.22% (PUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** The market is getting lit up by 16% and I am selling my mother's silver to ape into this candle. Don't ask questions, just mash the buy button before the green line stops!
+
+![LIT Graphic](images/02_PUMP_LIT.png)
+
+---
+
+## 3. Pump.fun ($PUMP) — +14.63% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Oh boy, the pie is baking so high in the sky today! I bought three slices with my birthday money and now we are all going to be rich forever!
+**CMC Comment:** Oh look, the coin literally named PUMP is pumping! I drew a smiley face on the chart because love and unhinged speculatory euphoria always win!
 
-![PIEVERSE Graphic](images/02_PUMP_PIEVERSE.png)
-
----
-
-## 3. Pepe ($PEPE) — +4.28% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Listen to me, you leverage-loving degens: green frog goes up, you take profit before the rug gets pulled out from under your cheap shoes. Simple math.
-
-![PEPE Graphic](images/03_PUMP_PEPE.png)
+![PUMP Graphic](images/03_PUMP_PUMP.png)
 
 ---
 
-## 4. Bittensor ($TAO) — +2.89% (PUMP)
+## 4. Morpho ($MORPHO) — +13.69% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Fascinating. The neural network algorithm has clearly optimized human avarice into a mild green candle, proving that artificial intelligence understands greed better than ethics.
+**CMC Comment:** Econometrically speaking, a 13.69% expansion indicates an influx of retail FOMO overriding baseline risk models. I suggest holding until total systemic collapse.
 
-![TAO Graphic](images/04_PUMP_TAO.png)
+![MORPHO Graphic](images/04_PUMP_MORPHO.png)
 
 ---
 
-## 5. LayerZero ($ZRO) — +2.67% (PUMP)
+## 5. Cronos ($CRO) — +13.43% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Cross-chain interoperability is just a fancy word for transferring my newly printed gains directly into champagne bottles.
+**CMC Comment:** Matt Damon promised me fortune favors the brave, so I put my life savings into CRO at the absolute local top. We are flying straight to the moon or bankruptcy court!
 
-![ZRO Graphic](images/05_PUMP_ZRO.png)
-
----
-
-## 6. Internet Computer ($ICP) — -5.16% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** My empirical calculations indicate that replacing the entire world wide web with a falling chart was historically ill-advised.
-
-![ICP Graphic](images/06_DUMP_ICP.png)
+![CRO Graphic](images/05_PUMP_CRO.png)
 
 ---
 
-## 7. Stellar ($XLM) — -5.26% (DUMP)
+## 6. Janus Henderson Anemoy AAA CLO Fund ($JAAA) — 0.0% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Stellar? More like grounded in the gutter! Pack it up boys, your cross-border payments just paid for someone else's lunch.
+**CMC Comment:** A grand zero percent move? What kind of financial trash stands completely still while I am trying to panic sell my shirt off?!
 
-![XLM Graphic](images/07_DUMP_XLM.png)
+![JAAA Graphic](images/06_DUMP_JAAA.png)
 
 ---
 
-## 8. NEAR Protocol ($NEAR) — -6.5% (DUMP)
+## 7. Dai ($DAI) — -0.0% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** A sub-fractional deviation from the dollar peg triggers severe operational anxiety. Panic selling stablecoins remains mathematically pristine behavior.
+
+![DAI Graphic](images/07_DUMP_DAI.png)
+
+---
+
+## 8. USD1 ($USD1) — -0.01% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** It said NEAR, but my portfolio feels so far away from happiness right now... did somebody turn off the green lights?
+**CMC Comment:** Down 0.01 percent?! The universe is collapsing into total darkness and all my digital dollars are melting away into pure sadness!
 
-![NEAR Graphic](images/08_DUMP_NEAR.png)
+![USD1 Graphic](images/08_DUMP_USD1.png)
 
 ---
 
-## 9. Midnight ($NIGHT) — -6.97% (DUMP)
+## 9. LEO Token ($LEO) — -4.74% (DUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Total darkness in the order book. I usually prefer my red velvet limited edition, but this dump is just tacky.
+**CMC Comment:** Down almost 5 percent? Time to blame secret cabal manipulation and quietly dump my entire bag behind the barn.
 
-![NIGHT Graphic](images/09_DUMP_NIGHT.png)
+![LEO Graphic](images/09_DUMP_LEO.png)
 
 ---
 
-## 10. MemeCore ($M) — -8.79% (DUMP)
+## 10. Pieverse ($PIEVERSE) — -12.79% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** You bought a token named after a single letter and expected a mansion? Get out of here and grab a mop.
+**CMC Comment:** Pieverse just served up a 12% slice of pure dumpster fire! My bags are heavy, my spirit is broken, and I am looking for whoever sold me this pie!
 
-![M Graphic](images/10_DUMP_M.png)
+![PIEVERSE Graphic](images/10_DUMP_PIEVERSE.png)
 
 ---
