@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Ethena ($ENA) — +23.3% (PUMP)
+## 1. Sky ($SKY) — +6.78% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Up 23% in a single day, which means I have already quit my day job and mortgaged the barn for more yield. Synthetic dollars are basically real dollars if you squint hard enough.
+**CMC Comment:** We are soaring directly into the stratosphere, baby, and my wealth manager is currently weeping tears of pure joy into his cognac!
 
-![ENA Graphic](images/01_PUMP_ENA.png)
-
----
-
-## 2. Lighter ($LIT) — +16.22% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** The market is getting lit up by 16% and I am selling my mother's silver to ape into this candle. Don't ask questions, just mash the buy button before the green line stops!
-
-![LIT Graphic](images/02_PUMP_LIT.png)
+![SKY Graphic](images/01_PUMP_SKY.png)
 
 ---
 
-## 3. Pump.fun ($PUMP) — +14.63% (PUMP)
+## 2. Venice Token ($VVV) — +5.42% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Oh look, the coin literally named PUMP is pumping! I drew a smiley face on the chart because love and unhinged speculatory euphoria always win!
+**CMC Comment:** The cosmic universe is floating like a peaceful gondola down a river of bright green candles!
+
+![VVV Graphic](images/02_PUMP_VVV.png)
+
+---
+
+## 3. Pump.fun ($PUMP) — +4.13% (PUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Hey, look at that, the coin is literally named PUMP and it is actually pumping, so hand over the green before I call my guys!
 
 ![PUMP Graphic](images/03_PUMP_PUMP.png)
 
 ---
 
-## 4. Morpho ($MORPHO) — +13.69% (PUMP)
+## 4. MemeCore ($M) — +3.58% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Econometrically speaking, a 13.69% expansion indicates an influx of retail FOMO overriding baseline risk models. I suggest holding until total systemic collapse.
+**CMC Comment:** Empirical evidence suggests the memetic core is experiencing a localized rupture of hyper-bullish sentiment.
 
-![MORPHO Graphic](images/04_PUMP_MORPHO.png)
+![M Graphic](images/04_PUMP_M.png)
 
 ---
 
-## 5. Cronos ($CRO) — +13.43% (PUMP)
+## 5. Algorand ($ALGO) — +2.28% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Matt Damon promised me fortune favors the brave, so I put my life savings into CRO at the absolute local top. We are flying straight to the moon or bankruptcy court!
+**CMC Comment:** Two percent in the green is all the justification I need to order a second yacht and leverage the farm!
 
-![CRO Graphic](images/05_PUMP_CRO.png)
+![ALGO Graphic](images/05_PUMP_ALGO.png)
 
 ---
 
-## 6. Janus Henderson Anemoy AAA CLO Fund ($JAAA) — 0.0% (DUMP)
+## 6. Bitcoin Cash ($BCH) — -3.96% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** A grand zero percent move? What kind of financial trash stands completely still while I am trying to panic sell my shirt off?!
+**CMC Comment:** My cousin bought the wrong Bitcoin again and now we are staring at a absolute dumpster fire in the driveway!
 
-![JAAA Graphic](images/06_DUMP_JAAA.png)
+![BCH Graphic](images/06_DUMP_BCH.png)
 
 ---
 
-## 7. Dai ($DAI) — -0.0% (DUMP)
+## 7. Injective ($INJ) — -3.97% (DUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** A sub-fractional deviation from the dollar peg triggers severe operational anxiety. Panic selling stablecoins remains mathematically pristine behavior.
+**CMC Comment:** This algorithmic bleed represents a fascinating yet devastating destruction of retail liquidity.
 
-![DAI Graphic](images/07_DUMP_DAI.png)
+![INJ Graphic](images/07_DUMP_INJ.png)
 
 ---
 
-## 8. USD1 ($USD1) — -0.01% (DUMP)
+## 8. Mantle ($MNT) — -4.19% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Down 0.01 percent?! The universe is collapsing into total darkness and all my digital dollars are melting away into pure sadness!
+**CMC Comment:** The earth mantle is sinking today, but remember that every red valley is just a resting spot for your soul!
 
-![USD1 Graphic](images/08_DUMP_USD1.png)
+![MNT Graphic](images/08_DUMP_MNT.png)
 
 ---
 
-## 9. LEO Token ($LEO) — -4.74% (DUMP)
+## 9. LayerZero ($ZRO) — -4.55% (DUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Down almost 5 percent? Time to blame secret cabal manipulation and quietly dump my entire bag behind the barn.
+**CMC Comment:** LayerZero? More like Layer Hero-to-Zero after I just wiped out my fourth retirement account in ten minutes!
 
-![LEO Graphic](images/09_DUMP_LEO.png)
+![ZRO Graphic](images/09_DUMP_ZRO.png)
 
 ---
 
-## 10. Pieverse ($PIEVERSE) — -12.79% (DUMP)
+## 10. Kaspa ($KAS) — -4.56% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Pieverse just served up a 12% slice of pure dumpster fire! My bags are heavy, my spirit is broken, and I am looking for whoever sold me this pie!
+**CMC Comment:** Dumped faster than Sunday trash in New Jersey! Hold my bag while I find the guy responsible for this madness!
 
-![PIEVERSE Graphic](images/10_DUMP_PIEVERSE.png)
+![KAS Graphic](images/10_DUMP_KAS.png)
 
 ---
