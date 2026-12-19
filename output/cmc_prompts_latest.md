@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Sky ($SKY) — +6.78% (PUMP)
+## 1. Morpho ($MORPHO) — +17.44% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** We are soaring directly into the stratosphere, baby, and my wealth manager is currently weeping tears of pure joy into his cognac!
+**CMC Comment:** Up seventeen percent and I'm already leasing a third yacht before even looking at what the protocol does! We are so back, baby!
 
-![SKY Graphic](images/01_PUMP_SKY.png)
+![MORPHO Graphic](images/01_PUMP_MORPHO.png)
 
 ---
 
-## 2. Venice Token ($VVV) — +5.42% (PUMP)
+## 2. Worldcoin ($WLD) — +16.9% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The cosmic universe is floating like a peaceful gondola down a river of bright green candles!
+**CMC Comment:** Scanning my eyeballs for green candles feels like such a beautiful, organic trade for my spiritual aura.
 
-![VVV Graphic](images/02_PUMP_VVV.png)
-
----
-
-## 3. Pump.fun ($PUMP) — +4.13% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Hey, look at that, the coin is literally named PUMP and it is actually pumping, so hand over the green before I call my guys!
-
-![PUMP Graphic](images/03_PUMP_PUMP.png)
+![WLD Graphic](images/02_PUMP_WLD.png)
 
 ---
 
-## 4. MemeCore ($M) — +3.58% (PUMP)
+## 3. Midnight ($NIGHT) — +14.33% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Empirical evidence suggests the memetic core is experiencing a localized rupture of hyper-bullish sentiment.
+**CMC Comment:** The nocturnal parabolic trajectory suggests a fourteen percent yield optimization driven by absolute market hysteria.
 
-![M Graphic](images/04_PUMP_M.png)
+![NIGHT Graphic](images/03_PUMP_NIGHT.png)
 
 ---
 
-## 5. Algorand ($ALGO) — +2.28% (PUMP)
+## 4. Bittensor ($TAO) — +10.43% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Two percent in the green is all the justification I need to order a second yacht and leverage the farm!
+**CMC Comment:** Artificial intelligence meets raw, unadulterated degenerate greed just like I always envisioned.
 
-![ALGO Graphic](images/05_PUMP_ALGO.png)
+![TAO Graphic](images/04_PUMP_TAO.png)
 
 ---
 
-## 6. Bitcoin Cash ($BCH) — -3.96% (DUMP)
+## 5. LayerZero ($ZRO) — +9.79% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** My cousin bought the wrong Bitcoin again and now we are staring at a absolute dumpster fire in the driveway!
+**CMC Comment:** LayerZero bridging straight into my bank account today, so move aside peasants.
 
-![BCH Graphic](images/06_DUMP_BCH.png)
+![ZRO Graphic](images/05_PUMP_ZRO.png)
 
 ---
 
-## 7. Injective ($INJ) — -3.97% (DUMP)
+## 6. Cronos ($CRO) — -2.01% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Down another two percent, which means I will be eating off the dollar menu while sitting in my premium airport lounge.
+
+![CRO Graphic](images/06_DUMP_CRO.png)
+
+---
+
+## 7. Pi Network ($PI) — -2.48% (DUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** This algorithmic bleed represents a fascinating yet devastating destruction of retail liquidity.
+**CMC Comment:** Tapping a smartphone screen daily for non-existent liquidity remains a fascinating study in psychological coping mechanisms.
 
-![INJ Graphic](images/07_DUMP_INJ.png)
+![PI Graphic](images/07_DUMP_PI.png)
 
 ---
 
-## 8. Mantle ($MNT) — -4.19% (DUMP)
+## 8. NEXO ($NEXO) — -2.56% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Daily interest payments are real cute until your principal decides to take a quick dirt bath.
+
+![NEXO Graphic](images/08_DUMP_NEXO.png)
+
+---
+
+## 9. Pearl ($PEARL) — -6.54% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The earth mantle is sinking today, but remember that every red valley is just a resting spot for your soul!
+**CMC Comment:** Oysters close up during tough times, so this red candle is just the universe protecting our inner shine.
 
-![MNT Graphic](images/08_DUMP_MNT.png)
+![PEARL Graphic](images/09_DUMP_PEARL.png)
 
 ---
 
-## 9. LayerZero ($ZRO) — -4.55% (DUMP)
+## 10. Pieverse ($PIEVERSE) — -9.78% (DUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** LayerZero? More like Layer Hero-to-Zero after I just wiped out my fourth retirement account in ten minutes!
+**CMC Comment:** Down almost ten percent today, which just means it is a discount if you ignore the smoke coming from the engine.
 
-![ZRO Graphic](images/09_DUMP_ZRO.png)
-
----
-
-## 10. Kaspa ($KAS) — -4.56% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Dumped faster than Sunday trash in New Jersey! Hold my bag while I find the guy responsible for this madness!
-
-![KAS Graphic](images/10_DUMP_KAS.png)
+![PIEVERSE Graphic](images/10_DUMP_PIEVERSE.png)
 
 ---
