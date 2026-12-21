@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Venice Token ($VVV) — +12.49% (PUMP)
+## 1. 币安人生 (BinanceLife) ($币安人生) — +2.89% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Floating through Venice Token gains like a gondola made of pure leverage! Time to order another round of Bellinis for the herd.
+**CMC Comment:** Up nearly 3% means my third offshore account is officially funded, so line up, degenerates!
 
-![VVV Graphic](images/01_PUMP_VVV.png)
-
----
-
-## 2. Pieverse ($PIEVERSE) — +6.76% (PUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The universe is baking a massive pie of financial freedom and we all get a slice! Grab your cosmic forks, sweet souls!
-
-![PIEVERSE Graphic](images/02_PUMP_PIEVERSE.png)
+![币安人生 Graphic](images/01_PUMP_币安人生.png)
 
 ---
 
-## 3. Midnight ($NIGHT) — +5.52% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Look at Midnight pumping while you sleepyheads were snoring. Wake up and smell the green candles or get outta the pasture!
-
-![NIGHT Graphic](images/03_PUMP_NIGHT.png)
-
----
-
-## 4. Algorand ($ALGO) — +4.31% (PUMP)
+## 2. Canton ($CC) — +0.66% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Mathematically speaking, a four percent upward trajectory in Algorand merely confirms my grand thesis on recursive bovinomics.
+**CMC Comment:** A 0.66% upward movement suggests micro-bullish sentiment that completely ignores basic thermodynamic market principles.
 
-![ALGO Graphic](images/04_PUMP_ALGO.png)
-
----
-
-## 5. Arbitrum ($ARB) — +3.33% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Arbitrum is creeping up and my chart patterns are looking sexier than a mint-condition Rolex. We are so back, boys!
-
-![ARB Graphic](images/05_PUMP_ARB.png)
+![CC Graphic](images/02_PUMP_CC.png)
 
 ---
 
-## 6. Worldcoin ($WLD) — -5.2% (DUMP)
+## 3. JUST ($JST) — +0.53% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** You traded your eyeball scans for a coin that drops five percent? My cousin Vinny sells better fake eyeballs behind the diner!
+**CMC Comment:** Just up a half percent and you green-candle dreamers think you own the block? Pay your protection fees first!
 
-![WLD Graphic](images/06_DUMP_WLD.png)
-
----
-
-## 7. Bittensor ($TAO) — -5.41% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** The so-called decentralized intelligence of Bittensor appears to be having an intellectual collapse today. How tragically predictable.
-
-![TAO Graphic](images/07_DUMP_TAO.png)
+![JST Graphic](images/03_PUMP_JST.png)
 
 ---
 
-## 8. Sky ($SKY) — -7.85% (DUMP)
+## 4. EUR CoinVertible ($EURCV) — +0.26% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Sky is falling, but remember that storm clouds are just nature's way of washing away weak hands! Sending calm vibes to your wallets.
+**CMC Comment:** The sweet little euro stablecoin bounced up a tiny bit, reminding us all that peace and micro-gains make the world go round!
 
-![SKY Graphic](images/08_DUMP_SKY.png)
+![EURCV Graphic](images/04_PUMP_EURCV.png)
 
 ---
 
-## 9. Ondo ($ONDO) — -9.28% (DUMP)
+## 5. EURC ($EURC) — +0.25% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Ondo took a nine percent dive right as I posted my bullish thread. Deleting the tweet and pivoting to shorting!
+**CMC Comment:** A quarter percent gain is practically a luxury yacht upgrade if you leverage it hard enough!
 
-![ONDO Graphic](images/09_DUMP_ONDO.png)
+![EURC Graphic](images/05_PUMP_EURC.png)
 
 ---
 
-## 10. Bitway ($BTW) — -59.5% (DUMP)
+## 6. Pump.fun ($PUMP) — -9.36% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Down sixty percent in a day? Bitway just performed a classic hit-and-run on your life savings, pal!
+**CMC Comment:** Pump.fun is dumping hard and I wanna know which scumbag pulled the plug on my bag!
 
-![BTW Graphic](images/10_DUMP_BTW.png)
+![PUMP Graphic](images/06_DUMP_PUMP.png)
+
+---
+
+## 7. Algorand ($ALGO) — -12.22% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** My calculations indicate this 12% decline is a textbook display of unrefined retail panic selling.
+
+![ALGO Graphic](images/07_DUMP_ALGO.png)
+
+---
+
+## 8. Pearl ($PEARL) — -13.09% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** Oh no, Pearl dropped over 13%, but every lost gem just wants to be found again!
+
+![PEARL Graphic](images/08_DUMP_PEARL.png)
+
+---
+
+## 9. Bitway ($BTW) — -17.67% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Down 17%? By the way, whoever sold, I got your IP address right here!
+
+![BTW Graphic](images/09_DUMP_BTW.png)
+
+---
+
+## 10. Ondo ($ONDO) — -19.0% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Down 19% just means it is prime time to borrow against your house and buy the discount dip, baby!
+
+![ONDO Graphic](images/10_DUMP_ONDO.png)
 
 ---
