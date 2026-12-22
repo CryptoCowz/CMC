@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. 币安人生 (BinanceLife) ($币安人生) — +2.89% (PUMP)
+## 1. Canton ($CC) — +8.78% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Up nearly 3% means my third offshore account is officially funded, so line up, degenerates!
+**CMC Comment:** Up almost 9 percent today! I just quit my day job to focus full-time on staring at this glorious green candle.
 
-![币安人生 Graphic](images/01_PUMP_币安人生.png)
-
----
-
-## 2. Canton ($CC) — +0.66% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** A 0.66% upward movement suggests micro-bullish sentiment that completely ignores basic thermodynamic market principles.
-
-![CC Graphic](images/02_PUMP_CC.png)
+![CC Graphic](images/01_PUMP_CC.png)
 
 ---
 
-## 3. JUST ($JST) — +0.53% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Just up a half percent and you green-candle dreamers think you own the block? Pay your protection fees first!
-
-![JST Graphic](images/03_PUMP_JST.png)
-
----
-
-## 4. EUR CoinVertible ($EURCV) — +0.26% (PUMP)
+## 2. Algorand ($ALGO) — +7.11% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The sweet little euro stablecoin bounced up a tiny bit, reminding us all that peace and micro-gains make the world go round!
+**CMC Comment:** The universe is finally rewarding my pure vibes and unshakeable diamond hooves! Next stop, galactic financial freedom.
 
-![EURCV Graphic](images/04_PUMP_EURCV.png)
-
----
-
-## 5. EURC ($EURC) — +0.25% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** A quarter percent gain is practically a luxury yacht upgrade if you leverage it hard enough!
-
-![EURC Graphic](images/05_PUMP_EURC.png)
+![ALGO Graphic](images/02_PUMP_ALGO.png)
 
 ---
 
-## 6. Pump.fun ($PUMP) — -9.36% (DUMP)
+## 3. OKB ($OKB) — +2.55% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Pump.fun is dumping hard and I wanna know which scumbag pulled the plug on my bag!
+**CMC Comment:** A 2.5 percent pump? Listen pal, green is green, and I am already browsing pre-owned yachts on Craigslist.
 
-![PUMP Graphic](images/06_DUMP_PUMP.png)
+![OKB Graphic](images/03_PUMP_OKB.png)
 
 ---
 
-## 7. Algorand ($ALGO) — -12.22% (DUMP)
+## 4. JUST ($JST) — +1.85% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** My calculations indicate this 12% decline is a textbook display of unrefined retail panic selling.
+**CMC Comment:** Historically speaking, a 1.85 percent increase is statistically negligible, yet the herd insists on popping cheap champagne.
 
-![ALGO Graphic](images/07_DUMP_ALGO.png)
-
----
-
-## 8. Pearl ($PEARL) — -13.09% (DUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Oh no, Pearl dropped over 13%, but every lost gem just wants to be found again!
-
-![PEARL Graphic](images/08_DUMP_PEARL.png)
+![JST Graphic](images/04_PUMP_JST.png)
 
 ---
 
-## 9. Bitway ($BTW) — -17.67% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Down 17%? By the way, whoever sold, I got your IP address right here!
-
-![BTW Graphic](images/09_DUMP_BTW.png)
-
----
-
-## 10. Ondo ($ONDO) — -19.0% (DUMP)
+## 5. Cosmos Hub ($ATOM) — +1.64% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Down 19% just means it is prime time to borrow against your house and buy the discount dip, baby!
+**CMC Comment:** We are back, baby! If you didn't buy ATOM under a dollar, you simply hate pure unadulterated generational wealth.
 
-![ONDO Graphic](images/10_DUMP_ONDO.png)
+![ATOM Graphic](images/05_PUMP_ATOM.png)
+
+---
+
+## 6. NEAR Protocol ($NEAR) — -5.9% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Hey, who turned off the lights? I was promised a lambo, not a one-way ticket behind the local fast food dumpster.
+
+![NEAR Graphic](images/06_DUMP_NEAR.png)
+
+---
+
+## 7. Figure Heloc ($FIGR_HELOC) — -6.41% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** A fascinating display of panic selling. The psychological fragility of these retail bagholders never ceases to amuse my analytical mind.
+
+![FIGR_HELOC Graphic](images/07_DUMP_FIGR_HELOC.png)
+
+---
+
+## 8. Sky ($SKY) — -9.12% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** It is not a crash, it is just the market taking a deep, cleansing breath before ascending to a higher spiritual dimension!
+
+![SKY Graphic](images/08_DUMP_SKY.png)
+
+---
+
+## 9. Lighter ($LIT) — -10.23% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** My portfolio just took a ten percent haircut, but real chads view this market disaster as a limited-time flash sale on pain.
+
+![LIT Graphic](images/09_DUMP_LIT.png)
+
+---
+
+## 10. Bitway ($BTW) — -27.6% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Down twenty-seven percent?! Somebody get the CEO on the phone right now before I personally turn this pasture into a crime scene!
+
+![BTW Graphic](images/10_DUMP_BTW.png)
 
 ---
