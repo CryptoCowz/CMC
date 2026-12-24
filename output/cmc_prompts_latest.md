@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Zcash ($ZEC) — +18.37% (PUMP)
+## 1. Starknet ($STRK) — +16.58% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Privately untraceable gains mean I do not have to explain to my ex-wife's lawyer where this newly minted yacht came from.
+**CMC Comment:** Finally, the layer-2 tech bros can afford single-malt again instead of drinking tap water. I've already leveraged my third yacht to double down.
 
-![ZEC Graphic](images/01_PUMP_ZEC.png)
-
----
-
-## 2. Starknet ($STRK) — +14.08% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** The zero-knowledge cryptographic proofs clearly demonstrate that retail momentum is inversely proportional to basic risk management.
-
-![STRK Graphic](images/02_PUMP_STRK.png)
+![STRK Graphic](images/01_PUMP_STRK.png)
 
 ---
 
-## 3. Ethena ($ENA) — +13.2% (PUMP)
+## 2. Bitway ($BTW) — +13.46% (PUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Bitway is flying higher than a mob tax evasion scheme. Don't ask questions, just grab the bag and run before the Feds notice.
+
+![BTW Graphic](images/02_PUMP_BTW.png)
+
+---
+
+## 3. Pump.fun ($PUMP) — +12.59% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** These synthetic dollars are vibrating at such a high spiritual frequency today that my third eye just auto-cleared the leverage!
+**CMC Comment:** The universe is beaming pure, concentrated dopamine straight into our wallets today! Pump.fun is truly manifest destiny for our collective spirit!
 
-![ENA Graphic](images/03_PUMP_ENA.png)
+![PUMP Graphic](images/03_PUMP_PUMP.png)
 
 ---
 
-## 4. Worldcoin ($WLD) — +9.78% (PUMP)
+## 4. Zcash ($ZEC) — +8.88% (PUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** My quantitative algorithms indicate privacy coins are surging due to an acute statistical spike in global paranoia. Fascinating theoretical yield.
+
+![ZEC Graphic](images/04_PUMP_ZEC.png)
+
+---
+
+## 5. Venice Token ($VVV) — +8.68% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** I sold the biometric rights of both irises to a chrome orb, and frankly, the green candle was worth every pixel.
+**CMC Comment:** Venice is floating straight to the moon while the rest of the market drowns in mid-tier mediocrity. Order the caviar, gents.
 
-![WLD Graphic](images/04_PUMP_WLD.png)
-
----
-
-## 5. Arbitrum ($ARB) — +8.14% (PUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Layer 2 scaling is just universe-level healing for Ethereum's congested financial chakras.
-
-![ARB Graphic](images/05_PUMP_ARB.png)
+![VVV Graphic](images/05_PUMP_VVV.png)
 
 ---
 
-## 6. Monero ($XMR) — -2.9% (DUMP)
+## 6. Quant ($QNT) — -1.4% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** They call it untraceable privacy cash, but the only thing untraceable right now is my missing life savings.
+**CMC Comment:** Quant took a dive faster than a squealer wearing concrete shoes. You call this a mild pullback? I call it a shakedown.
 
-![XMR Graphic](images/06_DUMP_XMR.png)
-
----
-
-## 7. MemeCore ($M) — -3.78% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** You called it MemeCore, but all I see is a core class in getting dumped on by anon teenagers.
-
-![M Graphic](images/07_DUMP_M.png)
+![QNT Graphic](images/06_DUMP_QNT.png)
 
 ---
 
-## 8. Canton ($CC) — -6.58% (DUMP)
+## 7. Worldcoin ($WLD) — -1.46% (DUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** A downward trajectory of six percent is merely the market recalibrating its structural inadequacy before reaching total entropy.
+**CMC Comment:** Scanning human eyeballs apparently yields diminishing marginal utility when the chart trends downward. A tragic misuse of optical data.
 
-![CC Graphic](images/08_DUMP_CC.png)
+![WLD Graphic](images/07_DUMP_WLD.png)
 
 ---
 
-## 9. Rain ($RAIN) — -6.88% (DUMP)
+## 8. Figure Heloc ($FIGR_HELOC) — -1.6% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Imagine taking a home equity loan on the blockchain just to watch your backyard liquidate in real-time. Simply tragic.
+
+![FIGR_HELOC Graphic](images/08_DUMP_FIGR_HELOC.png)
+
+---
+
+## 9. Morpho ($MORPHO) — -1.86% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Do not panic over financial precipitation, family! Rain is just the universe watering our red portfolios so green leaves can grow tomorrow.
+**CMC Comment:** Morpho is just shedding its old skin so it can emerge as a beautiful financial butterfly later! Hold onto the cosmic vibes, friends!
 
-![RAIN Graphic](images/09_DUMP_RAIN.png)
+![MORPHO Graphic](images/09_DUMP_MORPHO.png)
 
 ---
 
-## 10. Bitway ($BTW) — -18.26% (DUMP)
+## 10. Ethena ($ENA) — -3.37% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Down eighteen percent in one afternoon? Get this Bitway garbage off my screen before I put my fist through the glass.
+**CMC Comment:** Ethena's synthetic yield is bleeding like a stuck pig right now. I'm pulling out what's left and taking it straight to the racetrack.
 
-![BTW Graphic](images/10_DUMP_BTW.png)
+![ENA Graphic](images/10_DUMP_ENA.png)
 
 ---
