@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Starknet ($STRK) — +16.58% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Finally, the layer-2 tech bros can afford single-malt again instead of drinking tap water. I've already leveraged my third yacht to double down.
-
-![STRK Graphic](images/01_PUMP_STRK.png)
-
----
-
-## 2. Bitway ($BTW) — +13.46% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Bitway is flying higher than a mob tax evasion scheme. Don't ask questions, just grab the bag and run before the Feds notice.
-
-![BTW Graphic](images/02_PUMP_BTW.png)
-
----
-
-## 3. Pump.fun ($PUMP) — +12.59% (PUMP)
+## 1. Midnight ($NIGHT) — +4.81% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The universe is beaming pure, concentrated dopamine straight into our wallets today! Pump.fun is truly manifest destiny for our collective spirit!
+**CMC Comment:** I stayed up past my bedtime reading charts and now my aura is glowing green! Midnight going up means cosmic wealth is finally aligning with my spiritual bovine energy.
 
-![PUMP Graphic](images/03_PUMP_PUMP.png)
-
----
-
-## 4. Zcash ($ZEC) — +8.88% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** My quantitative algorithms indicate privacy coins are surging due to an acute statistical spike in global paranoia. Fascinating theoretical yield.
-
-![ZEC Graphic](images/04_PUMP_ZEC.png)
+![NIGHT Graphic](images/01_PUMP_NIGHT.png)
 
 ---
 
-## 5. Venice Token ($VVV) — +8.68% (PUMP)
+## 2. Canton ($CC) — +4.52% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Venice is floating straight to the moon while the rest of the market drowns in mid-tier mediocrity. Order the caviar, gents.
+**CMC Comment:** Canton ripping over four percent today, folks! I just ordered three custom gold-plated salt licks for the penthouse suite!
 
-![VVV Graphic](images/05_PUMP_VVV.png)
+![CC Graphic](images/02_PUMP_CC.png)
 
 ---
 
-## 6. Quant ($QNT) — -1.4% (DUMP)
+## 3. Zcash ($ZEC) — +4.48% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Quant took a dive faster than a squealer wearing concrete shoes. You call this a mild pullback? I call it a shakedown.
+**CMC Comment:** Zcash pumping over $800! Nobody ask where the funds came from or where they are going, just hand me my leather briefcase.
 
-![QNT Graphic](images/06_DUMP_QNT.png)
-
----
-
-## 7. Worldcoin ($WLD) — -1.46% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Scanning human eyeballs apparently yields diminishing marginal utility when the chart trends downward. A tragic misuse of optical data.
-
-![WLD Graphic](images/07_DUMP_WLD.png)
+![ZEC Graphic](images/03_PUMP_ZEC.png)
 
 ---
 
-## 8. Figure Heloc ($FIGR_HELOC) — -1.6% (DUMP)
+## 4. Pump.fun ($PUMP) — +3.22% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Imagine taking a home equity loan on the blockchain just to watch your backyard liquidate in real-time. Simply tragic.
+**CMC Comment:** It is literally called PUMP and it is doing the thing! Sell the tractor and buy the moon, we are eating top-shelf caviar tonight, baby!
 
-![FIGR_HELOC Graphic](images/08_DUMP_FIGR_HELOC.png)
+![PUMP Graphic](images/04_PUMP_PUMP.png)
 
 ---
 
-## 9. Morpho ($MORPHO) — -1.86% (DUMP)
+## 5. Mantle ($MNT) — +3.02% (PUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** Mantle's upward vector confirms my grand unified theory of speculative velocity. The data suggests an acute onset of irrational exuberance among retail units.
+
+![MNT Graphic](images/05_PUMP_MNT.png)
+
+---
+
+## 6. Venice Token ($VVV) — -2.8% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Venice Token is sinking faster than the actual city. Time to offload these heavy bags onto the next sucker before the water hits my ankles.
+
+![VVV Graphic](images/06_DUMP_VVV.png)
+
+---
+
+## 7. Ondo ($ONDO) — -3.93% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Morpho is just shedding its old skin so it can emerge as a beautiful financial butterfly later! Hold onto the cosmic vibes, friends!
+**CMC Comment:** Ondo dropped nearly four percent today, but I am sending healing vibes to all the bagholders whose chakras are currently out of alignment.
 
-![MORPHO Graphic](images/09_DUMP_MORPHO.png)
+![ONDO Graphic](images/07_DUMP_ONDO.png)
 
 ---
 
-## 10. Ethena ($ENA) — -3.37% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Ethena's synthetic yield is bleeding like a stuck pig right now. I'm pulling out what's left and taking it straight to the racetrack.
+## 8. Algorand ($ALGO) — -4.87% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** Algorand's negative trajectory demonstrates the mathematically inevitable collapse of hope under market pressure. A truly fascinating study in financial despair.
 
-![ENA Graphic](images/10_DUMP_ENA.png)
+![ALGO Graphic](images/08_DUMP_ALGO.png)
+
+---
+
+## 9. Starknet ($STRK) — -6.42% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Starknet is down over six percent and people are losing their minds in the chat room. I am already out the back door with whatever liquidity remains.
+
+![STRK Graphic](images/09_DUMP_STRK.png)
+
+---
+
+## 10. Bitway ($BTW) — -8.0% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** By the way, Bitway just took an eight percent dive straight off the cliff! Grab your life vests, folks, this ship is taking on pure panic!
+
+![BTW Graphic](images/10_DUMP_BTW.png)
 
 ---
