@@ -1,80 +1,80 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Pieverse ($PIEVERSE) — +13.07% (PUMP)
+## 1. Pump.fun ($PUMP) — +11.76% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** I just remortgaged my grandmas bakery to double down on PIEVERSE because dessert-themed wealth is the only real inflation hedge left.
+**CMC Comment:** Up 11%! I just put my grandma's life savings into a fresh memecoin launched five seconds ago, and I'm already shopping for a secondary yacht!
 
-![PIEVERSE Graphic](images/01_PUMP_PIEVERSE.png)
-
----
-
-## 2. Lighter ($LIT) — +6.07% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Lighter is up 6 percent which means I can finally afford the premium lighter fluid for my jet ski so call the wife and tell her we are eating hot dogs tonight.
-
-![LIT Graphic](images/02_PUMP_LIT.png)
+![PUMP Graphic](images/01_PUMP_PUMP.png)
 
 ---
 
-## 3. Bittensor ($TAO) — +5.2% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Mathematically speaking, Bittensor's upward vector confirms that decentralized machine intelligence is vastly superior to the average retail trader's brain.
-
-![TAO Graphic](images/03_PUMP_TAO.png)
-
----
-
-## 4. Canton ($CC) — +4.32% (PUMP)
+## 2. Midnight ($NIGHT) — +5.65% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Canton is sparkling up today and my chakras tell me this green candle is personally healing my financial trauma.
+**CMC Comment:** The stars have aligned as Midnight glows up over 5%, wrapping our portfolios in warm, mystical profit-blankets!
 
-![CC Graphic](images/04_PUMP_CC.png)
-
----
-
-## 5. Figure Heloc ($FIGR_HELOC) — +3.21% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Taking out a home equity loan to buy a coin named HELOC is the exact kind of recursive financial genius that gets you a corner booth at the club.
-
-![FIGR_HELOC Graphic](images/05_PUMP_FIGR_HELOC.png)
+![NIGHT Graphic](images/02_PUMP_NIGHT.png)
 
 ---
 
-## 6. XDC Network ($XDC) — -2.37% (DUMP)
+## 3. Pieverse ($PIEVERSE) — +5.18% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** XDC is down 2 percent and my brother-in-law is already calling the cops claiming his digital bricks were stolen out of his wallet.
+**CMC Comment:** Listen to me, a 5% slice of the Pieverse means you don't ask questions, you just take your dough and keep your mouth shut!
 
-![XDC Graphic](images/06_DUMP_XDC.png)
+![PIEVERSE Graphic](images/03_PUMP_PIEVERSE.png)
 
 ---
 
-## 7. Avalanche ($AVAX) — -2.83% (DUMP)
+## 4. Lighter ($LIT) — +4.28% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** An avalanche of negative sentiment has swept through AVAX, perfectly illustrating the thermodynamic inevitability of holding speculative bags down a mountain.
+**CMC Comment:** A 4.28% upward trajectory on Lighter proves that even minimal thermal energy can briefly illuminate a fundamentally dark market.
 
-![AVAX Graphic](images/07_DUMP_AVAX.png)
-
----
-
-## 8. Mantle ($MNT) — -2.9% (DUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Mantle is dipping slightly but I am sending peaceful, calming vibes to my portfolio so the candles do not get sad and drop any further.
-
-![MNT Graphic](images/08_DUMP_MNT.png)
+![LIT Graphic](images/04_PUMP_LIT.png)
 
 ---
 
-## 9. Polkadot ($DOT) — -3.5% (DUMP)
+## 5. Bittensor ($TAO) — +3.94% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Polkadot is bleeding again which means it is officially time to connect all my parachains directly to a giant glass of cheap cabernet.
+**CMC Comment:** Decentralized AI is pumping up almost 4%! I don't know what a neural network does, but it sounds terribly expensive and extremely bullish!
 
-![DOT Graphic](images/09_DUMP_DOT.png)
+![TAO Graphic](images/05_PUMP_TAO.png)
 
 ---
 
-## 10. Bitway ($BTW) — -15.39% (DUMP)
+## 6. Pepe ($PEPE) — -1.9% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Bitway just dropped 15 percent like a sack of wet cement, so if anyone needs me I will be hiding under the bleachers screaming at my phone.
+**CMC Comment:** Down almost 2%? You tell that green frog he better pay up by tomorrow or he's gonna end up as fried legs behind the warehouse.
+
+![PEPE Graphic](images/06_DUMP_PEPE.png)
+
+---
+
+## 7. Beldex ($BDX) — -2.48% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** A 2.48% decline in Beldex privacy token reminds us that anonymity cannot hide you from the cold, inevitable mathematical reality of capital flight.
+
+![BDX Graphic](images/07_DUMP_BDX.png)
+
+---
+
+## 8. Venice Token ($VVV) — -3.07% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Venice is down 3%, but hey, sinking cities are iconic! Buy the flood water, guys!
+
+![VVV Graphic](images/08_DUMP_VVV.png)
+
+---
+
+## 9. Pearl ($PEARL) — -3.74% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** Pearl dropped 3.74%, but true treasure isn't in token prices—it's in the beautiful lessons the universe teaches our fragile wallets.
+
+![PEARL Graphic](images/09_DUMP_PEARL.png)
+
+---
+
+## 10. Bitway ($BTW) — -21.76% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Down 21%?! Who ran off with the Bitway cash? Get 'em on the phone right now before I come down there myself!
 
 ![BTW Graphic](images/10_DUMP_BTW.png)
 
