@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Pump.fun ($PUMP) — +11.76% (PUMP)
+## 1. Venice Token ($VVV) — +13.64% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Up 11%! I just put my grandma's life savings into a fresh memecoin launched five seconds ago, and I'm already shopping for a secondary yacht!
+**CMC Comment:** Floating high in a gondola made of pure green candles! If you aren't buying VVV right now, you clearly hate romanticizing absolute financial recklessness.
 
-![PUMP Graphic](images/01_PUMP_PUMP.png)
+![VVV Graphic](images/01_PUMP_VVV.png)
 
 ---
 
-## 2. Midnight ($NIGHT) — +5.65% (PUMP)
+## 2. Pieverse ($PIEVERSE) — +2.76% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The stars have aligned as Midnight glows up over 5%, wrapping our portfolios in warm, mystical profit-blankets!
+**CMC Comment:** A little slice of heaven is still dessert! We are all baking our dreams together in the metaverse oven of infinite joy!
 
-![NIGHT Graphic](images/02_PUMP_NIGHT.png)
+![PIEVERSE Graphic](images/02_PUMP_PIEVERSE.png)
 
 ---
 
-## 3. Pieverse ($PIEVERSE) — +5.18% (PUMP)
+## 3. OKB ($OKB) — +2.08% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Listen to me, a 5% slice of the Pieverse means you don't ask questions, you just take your dough and keep your mouth shut!
+**CMC Comment:** Up two percent and the suits are already ordering bottle service. Just pay me my cut before the order book vanishes.
 
-![PIEVERSE Graphic](images/03_PUMP_PIEVERSE.png)
+![OKB Graphic](images/03_PUMP_OKB.png)
 
 ---
 
-## 4. Lighter ($LIT) — +4.28% (PUMP)
+## 4. Pump.fun ($PUMP) — +1.51% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** A 4.28% upward trajectory on Lighter proves that even minimal thermal energy can briefly illuminate a fundamentally dark market.
+**CMC Comment:** A statistically modest uptick on a token explicitly titled PUMP demonstrates the triumph of basic nominal conditioning over actual intrinsic value.
 
-![LIT Graphic](images/04_PUMP_LIT.png)
+![PUMP Graphic](images/04_PUMP_PUMP.png)
 
 ---
 
-## 5. Bittensor ($TAO) — +3.94% (PUMP)
+## 5. Midnight ($NIGHT) — +1.17% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Decentralized AI is pumping up almost 4%! I don't know what a neural network does, but it sounds terribly expensive and extremely bullish!
+**CMC Comment:** It’s midnight somewhere, which means it’s prime time to leverage your life savings into the dark and ride the green spark!
 
-![TAO Graphic](images/05_PUMP_TAO.png)
+![NIGHT Graphic](images/05_PUMP_NIGHT.png)
 
 ---
 
-## 6. Pepe ($PEPE) — -1.9% (DUMP)
+## 6. Lighter ($LIT) — -5.23% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Down almost 2%? You tell that green frog he better pay up by tomorrow or he's gonna end up as fried legs behind the warehouse.
+**CMC Comment:** They call it Lighter because it burns your wallet straight down to the ash. Just another Tuesday in the trenches.
 
-![PEPE Graphic](images/06_DUMP_PEPE.png)
-
----
-
-## 7. Beldex ($BDX) — -2.48% (DUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** A 2.48% decline in Beldex privacy token reminds us that anonymity cannot hide you from the cold, inevitable mathematical reality of capital flight.
-
-![BDX Graphic](images/07_DUMP_BDX.png)
+![LIT Graphic](images/06_DUMP_LIT.png)
 
 ---
 
-## 8. Venice Token ($VVV) — -3.07% (DUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Venice is down 3%, but hey, sinking cities are iconic! Buy the flood water, guys!
-
-![VVV Graphic](images/08_DUMP_VVV.png)
-
----
-
-## 9. Pearl ($PEARL) — -3.74% (DUMP)
+## 7. Ethena ($ENA) — -5.68% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Pearl dropped 3.74%, but true treasure isn't in token prices—it's in the beautiful lessons the universe teaches our fragile wallets.
+**CMC Comment:** Oh no, the chart is sliding down like a gentle little raindrop! But raindrops help the flowers grow, so hold your heavy bags with love!
 
-![PEARL Graphic](images/09_DUMP_PEARL.png)
+![ENA Graphic](images/07_DUMP_ENA.png)
 
 ---
 
-## 10. Bitway ($BTW) — -21.76% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Down 21%?! Who ran off with the Bitway cash? Get 'em on the phone right now before I come down there myself!
+## 8. Litecoin ($LTC) — -5.99% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** Observing digital silver transform into digital lead with mathematical precision. The linear decay of legacy assets remains predictably depressing.
 
-![BTW Graphic](images/10_DUMP_BTW.png)
+![LTC Graphic](images/08_DUMP_LTC.png)
+
+---
+
+## 9. Kaspa ($KAS) — -7.25% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** A seven percent dip just means the ultimate fire sale is live! I'm refinancing the ranch as we speak, visionaries only!
+
+![KAS Graphic](images/09_DUMP_KAS.png)
+
+---
+
+## 10. Starknet ($STRK) — -12.0% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Starknet? More like stark bankrupt. Down double digits and the bagholders are pretending it's just a routine health check for their wallets.
+
+![STRK Graphic](images/10_DUMP_STRK.png)
 
 ---
