@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Magma Finance ($MAGMA) — +183.6% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Up 183 percent overnight? I just sold my cousin's jet ski to market buy at the top, let's ride this volcano straight to the moon baby!
-
-![MAGMA Graphic](images/01_PUMP_MAGMA.png)
-
----
-
-## 2. Starknet ($STRK) — +9.77% (PUMP)
+## 1. Starknet ($STRK) — +26.85% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** My wealth manager told me Layer 2 tech was dead, but green candles look exquisite next to a 1982 Bordeaux.
+**CMC Comment:** Just dumped my kids' college fund into Starknet right at the top because who needs higher education when you have green candles?
 
-![STRK Graphic](images/02_PUMP_STRK.png)
+![STRK Graphic](images/01_PUMP_STRK.png)
 
 ---
 
-## 3. 币安人生 (BinanceLife) ($币安人生) — +8.61% (PUMP)
+## 2. Zcash ($ZEC) — +13.45% (PUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Privacy is back on the menu, which means I can finally hide all my questionable life choices and missing tax forms behind Zcash.
+
+![ZEC Graphic](images/02_PUMP_ZEC.png)
+
+---
+
+## 3. NEAR Protocol ($NEAR) — +11.83% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The universe whispered to manifest crypto prosperity today, and Binance Life is bringing total spiritual harmony to my wallet!
+**CMC Comment:** NEAR is floating so close to heaven right now, I can almost hear the angels singing about financial freedom!
 
-![币安人生 Graphic](images/03_PUMP_币安人生.png)
-
----
-
-## 4. Pieverse ($PIEVERSE) — +8.3% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Empirically speaking, baking tokenomics into a metaverse framework yields a temporary rise in speculative dopamine receptors.
-
-![PIEVERSE Graphic](images/04_PUMP_PIEVERSE.png)
+![NEAR Graphic](images/03_PUMP_NEAR.png)
 
 ---
 
-## 5. Algorand ($ALGO) — +8.11% (PUMP)
+## 4. Lighter ($LIT) — +9.2% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Algorand is finally pumping, which means I can stop pretending I bought it purely for the underlying academic whitepaper.
+**CMC Comment:** Lighter is sparking a massive rally, and I'm already shopping for a yacht before even reading the whitepaper.
 
-![ALGO Graphic](images/05_PUMP_ALGO.png)
-
----
-
-## 6. Ethena ($ENA) — -2.92% (DUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Another synthetic yield protocol acting like my second marriage—pure pain and absolutely zero collateral.
-
-![ENA Graphic](images/06_DUMP_ENA.png)
+![LIT Graphic](images/04_PUMP_LIT.png)
 
 ---
 
-## 7. Kaspa ($KAS) — -4.15% (DUMP)
+## 5. Canton ($CC) — +8.8% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** A standard algorithmic variance in the GHOSTDAG consensus, though retail bagholders are displaying acute structural panic.
+**CMC Comment:** Mathematically speaking, Canton's upward trajectory suggests a severe outbreak of irrational exuberance among retail speculators.
 
-![KAS Graphic](images/07_DUMP_KAS.png)
+![CC Graphic](images/05_PUMP_CC.png)
 
 ---
 
-## 8. Rain ($RAIN) — -5.96% (DUMP)
+## 6. Figure Heloc ($FIGR_HELOC) — -2.77% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Taking out a mortgage to buy FIGR_HELOC was peak financial genius, right up until my house disappeared into the order book.
+
+![FIGR_HELOC Graphic](images/06_DUMP_FIGR_HELOC.png)
+
+---
+
+## 7. XDC Network ($XDC) — -3.61% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** The statistical reality of XDC's decline confirms my thesis: bagholding is the primary source of friction in liquid markets.
+
+![XDC Graphic](images/07_DUMP_XDC.png)
+
+---
+
+## 8. Magma Finance ($MAGMA) — -4.78% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** This is just a gentle cleansing storm washing away our negative energy so new golden gains can sprout tomorrow!
+**CMC Comment:** Magma is melting down, but every red candle is just the universe giving us a warm, fiery hug to test our faith!
 
-![RAIN Graphic](images/08_DUMP_RAIN.png)
-
----
-
-## 9. Hyperliquid ($HYPE) — -6.43% (DUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** The hype has officially evaporated, leaving me holding heavy derivative bags instead of a functional retirement strategy.
-
-![HYPE Graphic](images/09_DUMP_HYPE.png)
+![MAGMA Graphic](images/08_DUMP_MAGMA.png)
 
 ---
 
-## 10. Lighter ($LIT) — -13.71% (DUMP)
+## 9. Pieverse ($PIEVERSE) — -11.21% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Lighter just blew out completely, taking my entire month's rent directly into the dark abyss.
+**CMC Comment:** Turns out Pieverse was ninety percent air and ten percent crust, and now we are all eating off the floor.
 
-![LIT Graphic](images/10_DUMP_LIT.png)
+![PIEVERSE Graphic](images/09_DUMP_PIEVERSE.png)
+
+---
+
+## 10. Bittensor ($TAO) — -12.75% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Artificial intelligence couldn't predict this dump, but my pure unrefined cope says it's time to sell a kidney and buy the dip.
+
+![TAO Graphic](images/10_DUMP_TAO.png)
 
 ---
