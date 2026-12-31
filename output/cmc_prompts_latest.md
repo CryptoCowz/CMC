@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Starknet ($STRK) — +26.85% (PUMP)
+## 1. Zcash ($ZEC) — +9.91% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Just dumped my kids' college fund into Starknet right at the top because who needs higher education when you have green candles?
+**CMC Comment:** Privacy is back in style, which means I can finally hide my third offshore account from my ex-wife and my tax attorney. Up ten percent and untraceable, just like my moral compass!
 
-![STRK Graphic](images/01_PUMP_STRK.png)
-
----
-
-## 2. Zcash ($ZEC) — +13.45% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Privacy is back on the menu, which means I can finally hide all my questionable life choices and missing tax forms behind Zcash.
-
-![ZEC Graphic](images/02_PUMP_ZEC.png)
+![ZEC Graphic](images/01_PUMP_ZEC.png)
 
 ---
 
-## 3. NEAR Protocol ($NEAR) — +11.83% (PUMP)
+## 2. Hyperliquid ($HYPE) — +9.36% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** NEAR is floating so close to heaven right now, I can almost hear the angels singing about financial freedom!
+**CMC Comment:** The sweet gentle breeze of leverage is lifting our spirits to the heavens! Everyone is getting so rich and happy, let us all hold hands and never look at the liquidation price!
 
-![NEAR Graphic](images/03_PUMP_NEAR.png)
-
----
-
-## 4. Lighter ($LIT) — +9.2% (PUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Lighter is sparking a massive rally, and I'm already shopping for a yacht before even reading the whitepaper.
-
-![LIT Graphic](images/04_PUMP_LIT.png)
+![HYPE Graphic](images/02_PUMP_HYPE.png)
 
 ---
 
-## 5. Canton ($CC) — +8.8% (PUMP)
-**Cast Member:** Professor Hartmut
-**CMC Comment:** Mathematically speaking, Canton's upward trajectory suggests a severe outbreak of irrational exuberance among retail speculators.
-
-![CC Graphic](images/05_PUMP_CC.png)
-
----
-
-## 6. Figure Heloc ($FIGR_HELOC) — -2.77% (DUMP)
+## 3. Pump.fun ($PUMP) — +6.11% (PUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Taking out a mortgage to buy FIGR_HELOC was peak financial genius, right up until my house disappeared into the order book.
+**CMC Comment:** Hey, look at that, the coin literally named Pump is pumping! I put my kid's college fund into a token called FatCatSolana and I'm already shopping for a jet ski!
 
-![FIGR_HELOC Graphic](images/06_DUMP_FIGR_HELOC.png)
+![PUMP Graphic](images/03_PUMP_PUMP.png)
 
 ---
 
-## 7. XDC Network ($XDC) — -3.61% (DUMP)
+## 4. Cosmos Hub ($ATOM) — +5.87% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** The statistical reality of XDC's decline confirms my thesis: bagholding is the primary source of friction in liquid markets.
+**CMC Comment:** Interoperability yields fascinating statistical anomalies today. While a five point eight percent surge hardly defies thermodynamics, it certainly keeps the pasture's retail cattle comfortably docile.
 
-![XDC Graphic](images/07_DUMP_XDC.png)
+![ATOM Graphic](images/04_PUMP_ATOM.png)
 
 ---
 
-## 8. Magma Finance ($MAGMA) — -4.78% (DUMP)
+## 5. Starknet ($STRK) — +4.39% (PUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Zero-knowledge proofs are proving to make my net worth go up! I don't know how the math works, but my broker says green candles mean order another bottle of champagne!
+
+![STRK Graphic](images/05_PUMP_STRK.png)
+
+---
+
+## 6. Midnight ($NIGHT) — -5.02% (DUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Magma is melting down, but every red candle is just the universe giving us a warm, fiery hug to test our faith!
+**CMC Comment:** Oh dear, it seems Midnight came a little early and turned off all the lights on our portfolios. Don't cry, little bagholders, the stars only shine when it is completely pitch dark!
 
-![MAGMA Graphic](images/08_DUMP_MAGMA.png)
+![NIGHT Graphic](images/06_DUMP_NIGHT.png)
 
 ---
 
-## 9. Pieverse ($PIEVERSE) — -11.21% (DUMP)
+## 7. Worldcoin ($WLD) — -5.77% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Turns out Pieverse was ninety percent air and ten percent crust, and now we are all eating off the floor.
+**CMC Comment:** I scanned my eyeballs into an orb for this? Now Sam Altman has my iris prints and all I got left is a wallet down six percent!
 
-![PIEVERSE Graphic](images/09_DUMP_PIEVERSE.png)
+![WLD Graphic](images/07_DUMP_WLD.png)
 
 ---
 
-## 10. Bittensor ($TAO) — -12.75% (DUMP)
-**Cast Member:** Skip Zinfandel
-**CMC Comment:** Artificial intelligence couldn't predict this dump, but my pure unrefined cope says it's time to sell a kidney and buy the dip.
+## 8. Pieverse ($PIEVERSE) — -5.88% (DUMP)
+**Cast Member:** Professor Hartmut
+**CMC Comment:** The theoretical slice of pie offered by Pieverse has experienced significant thermodynamic collapse. Investors are currently learning that virtual baked goods offer zero caloric or financial value.
 
-![TAO Graphic](images/10_DUMP_TAO.png)
+![PIEVERSE Graphic](images/08_DUMP_PIEVERSE.png)
+
+---
+
+## 9. MemeCore ($M) — -31.22% (DUMP)
+**Cast Member:** Skip Zinfandel
+**CMC Comment:** Down thirty-one percent in twenty-four hours! That isn't a dip, folks, that's an expedited elevator straight to the soup kitchen!
+
+![M Graphic](images/09_DUMP_M.png)
+
+---
+
+## 10. Magma Finance ($MAGMA) — -58.54% (DUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Down almost sixty percent? Magma Finance didn't just dump, it melted my entire life savings straight into liquid hot ash!
+
+![MAGMA Graphic](images/10_DUMP_MAGMA.png)
 
 ---
