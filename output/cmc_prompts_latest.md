@@ -1,81 +1,81 @@
 # Daily Top Movers: CMC Community Visuals & Posts
 
-## 1. Zcash ($ZEC) — +9.91% (PUMP)
+## 1. Magma Finance ($MAGMA) — +41.08% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Privacy is back in style, which means I can finally hide my third offshore account from my ex-wife and my tax attorney. Up ten percent and untraceable, just like my moral compass!
+**CMC Comment:** Up 41% today because real molten liquid finance melts paper hands instantly! Put on your heat-resistant goggles, boys, we are flying straight into the sun!
 
-![ZEC Graphic](images/01_PUMP_ZEC.png)
+![MAGMA Graphic](images/01_PUMP_MAGMA.png)
 
 ---
 
-## 2. Hyperliquid ($HYPE) — +9.36% (PUMP)
+## 2. Venice Token ($VVV) — +11.12% (PUMP)
 **Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** The sweet gentle breeze of leverage is lifting our spirits to the heavens! Everyone is getting so rich and happy, let us all hold hands and never look at the liquidation price!
+**CMC Comment:** Oh look, Venice Token is floating up like a magical little gondola! I hope the nice canal men do not drop my green candles into the water!
 
-![HYPE Graphic](images/02_PUMP_HYPE.png)
-
----
-
-## 3. Pump.fun ($PUMP) — +6.11% (PUMP)
-**Cast Member:** Frank Rizzo
-**CMC Comment:** Hey, look at that, the coin literally named Pump is pumping! I put my kid's college fund into a token called FatCatSolana and I'm already shopping for a jet ski!
-
-![PUMP Graphic](images/03_PUMP_PUMP.png)
+![VVV Graphic](images/02_PUMP_VVV.png)
 
 ---
 
-## 4. Cosmos Hub ($ATOM) — +5.87% (PUMP)
+## 3. Quant ($QNT) — +10.85% (PUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** Interoperability yields fascinating statistical anomalies today. While a five point eight percent surge hardly defies thermodynamics, it certainly keeps the pasture's retail cattle comfortably docile.
+**CMC Comment:** Interoperability metrics suggest a temporary irrational speculative spike. Enjoy your paper gains before the inevitable algorithmic recalibration.
 
-![ATOM Graphic](images/04_PUMP_ATOM.png)
+![QNT Graphic](images/03_PUMP_QNT.png)
 
 ---
 
-## 5. Starknet ($STRK) — +4.39% (PUMP)
+## 4. Ethena ($ENA) — +7.82% (PUMP)
+**Cast Member:** Frank Rizzo
+**CMC Comment:** Look at Ethena creeping up. I bought three mortgages worth at the bottom and now I am calling my ex-wife to tell her who is laughing.
+
+![ENA Graphic](images/04_PUMP_ENA.png)
+
+---
+
+## 5. Starknet ($STRK) — +7.14% (PUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Zero-knowledge proofs are proving to make my net worth go up! I don't know how the math works, but my broker says green candles mean order another bottle of champagne!
+**CMC Comment:** Starknet is pumping! Zero knowledge proofs? I have zero knowledge of when to exit, which makes me an absolute financial genius!
 
 ![STRK Graphic](images/05_PUMP_STRK.png)
 
 ---
 
-## 6. Midnight ($NIGHT) — -5.02% (DUMP)
-**Cast Member:** Sunshine Innocent Nimbus
-**CMC Comment:** Oh dear, it seems Midnight came a little early and turned off all the lights on our portfolios. Don't cry, little bagholders, the stars only shine when it is completely pitch dark!
-
-![NIGHT Graphic](images/06_DUMP_NIGHT.png)
-
----
-
-## 7. Worldcoin ($WLD) — -5.77% (DUMP)
+## 6. JUST ($JST) — -1.49% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** I scanned my eyeballs into an orb for this? Now Sam Altman has my iris prints and all I got left is a wallet down six percent!
+**CMC Comment:** JUST down another notch. 'Just' a minor correction, they said, right before my portfolio lost its steering wheel.
 
-![WLD Graphic](images/07_DUMP_WLD.png)
+![JST Graphic](images/06_DUMP_JST.png)
 
 ---
 
-## 8. Pieverse ($PIEVERSE) — -5.88% (DUMP)
+## 7. Bittensor ($TAO) — -1.76% (DUMP)
 **Cast Member:** Professor Hartmut
-**CMC Comment:** The theoretical slice of pie offered by Pieverse has experienced significant thermodynamic collapse. Investors are currently learning that virtual baked goods offer zero caloric or financial value.
+**CMC Comment:** Decentralized artificial intelligence cannot optimize for human panic selling. The network cognitive output remains intact while your net worth degrades.
 
-![PIEVERSE Graphic](images/08_DUMP_PIEVERSE.png)
+![TAO Graphic](images/07_DUMP_TAO.png)
 
 ---
 
-## 9. MemeCore ($M) — -31.22% (DUMP)
+## 8. Pepe ($PEPE) — -1.98% (DUMP)
+**Cast Member:** Sunshine Innocent Nimbus
+**CMC Comment:** The little green froggy looks a bit sleepy today! Maybe if we send him positive vibes and shiny stars he will hop back up!
+
+![PEPE Graphic](images/08_DUMP_PEPE.png)
+
+---
+
+## 9. Pearl ($PEARL) — -2.61% (DUMP)
 **Cast Member:** Skip Zinfandel
-**CMC Comment:** Down thirty-one percent in twenty-four hours! That isn't a dip, folks, that's an expedited elevator straight to the soup kitchen!
+**CMC Comment:** Clam shell snapped shut right on my toes! Pearl is dipping, but true alpha predators know you gotta choke on grit to get the shiny stuff!
 
-![M Graphic](images/09_DUMP_M.png)
+![PEARL Graphic](images/09_DUMP_PEARL.png)
 
 ---
 
-## 10. Magma Finance ($MAGMA) — -58.54% (DUMP)
+## 10. 币安人生 (BinanceLife) ($币安人生) — -3.82% (DUMP)
 **Cast Member:** Frank Rizzo
-**CMC Comment:** Down almost sixty percent? Magma Finance didn't just dump, it melted my entire life savings straight into liquid hot ash!
+**CMC Comment:** BinanceLife taking a dirt bath today. Turns out my life on Binance looks suspiciously like living out of a cardboard box under a bridge.
 
-![MAGMA Graphic](images/10_DUMP_MAGMA.png)
+![币安人生 Graphic](images/10_DUMP_币安人生.png)
 
 ---
